@@ -1,0 +1,541 @@
+{
+ "out": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/gadget-news-2026-11-28.mp4",
+ "format": "landscape",
+ "theme": "konala",
+ "cohost": false,
+ "brand": "KONALA VADDA?",
+ "segment": "GADGET NEWS",
+ "site": "youtube.com/@KonalaVadda",
+ "lid": {
+  "text": "?",
+  "color": "#FFC83D"
+ },
+ "lang": "te",
+ "captions": true,
+ "music": true,
+ "voice_files": "/Users/dk/indic-tts/kv_runs/2026-11-28-long",
+ "thumb": {
+  "text": "₹5.5 LAKH LAPTOP",
+  "text2": "ఇండియా లో!",
+  "tag": "GADGET NEWS",
+  "mood": "wow",
+  "pose": "point",
+  "image": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/hp_frontleft_cut.png"
+ },
+ "scenes": [
+  {
+   "kind": "hero",
+   "kicker": "CONFIRMED · INDIA LAUNCHES · NOV 26-27",
+   "title": "**₹5.5 లక్షల** laptop vs **₹9,999** phone",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/hp_life2.jpg",
+     "fit": "cover",
+     "label": "HP OmniBook Ultra 16"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/hp_frontopen_cut.png",
+     "fit": "contain",
+     "label": "Eclipse Gray"
+    }
+   ],
+   "items": [
+    "HP: ₹5,49,999",
+    "HMD Rise: ₹9,999",
+    "+ WhatsApp, iQOO, OPPO, realme"
+   ],
+   "beats": [
+    {
+     "say": "ఒక laptop ధర, దాదాపు ఐదున్నర లక్షల రూపాయలు! అదే వారం, ఇంకో brand పది వేల లోపు phone తెచ్చింది.",
+     "show": 2,
+     "mood": "wow",
+     "gesture": "open",
+     "caption": "HP OmniBook Ultra 16: **₹5,49,999** · HMD Rise: **₹9,999**"
+    },
+    {
+     "say": "ఇవాళ Gadget News లో, ఈ రెండు India launch లతో పాటు, WhatsApp లో కొత్త travel eSIM కూడా ఉంది.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "iQOO 16 India update, OPPO phones కి ColorOS 17, ఒక realme Ultra leak కూడా ఉన్నాయి.",
+     "show": 3
+    },
+    {
+     "say": "చివర్లో, ఏది కొనాలి, ఏది ఆగాలి, verdict కూడా చెప్తాను. చివరి వరకు చూడండి.",
+     "show": 3,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "01 / 06 · CONFIRMED · HP INDIA",
+   "title": "HP OmniBook Ultra 16: **₹5,49,999**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/hp_frontleft_cut.png",
+     "fit": "contain",
+     "label": "Eclipse Gray"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/hp_car1.jpg",
+     "fit": "cover",
+     "label": "16\" 3K OLED"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/hp_car3.jpg",
+     "fit": "cover",
+     "label": "Metal body"
+    }
+   ],
+   "items": [
+    "₹5,49,999 నుంచి",
+    "NVIDIA RTX Spark N1X",
+    "Shipping: Dec 1"
+   ],
+   "beats": [
+    {
+     "say": "ముందు, HP OmniBook Ultra 16. HP దీన్ని India లో launch చేసింది.",
+     "show": 0
+    },
+    {
+     "say": "దీని ధర, ఐదు లక్షల నలభై తొమ్మిది వేల, తొమ్మిది వందల తొంభై తొమ్మిది రూపాయల నుంచి మొదలవుతుంది.",
+     "show": 1,
+     "mood": "wow",
+     "caption": "Starts at **₹5,49,999** · Eclipse Gray"
+    },
+    {
+     "say": "Order లు, HP Online Store లో మాత్రమే. డెలివరీ, డిసెంబర్ ఒకటి నుంచి మొదలవుతుంది.",
+     "show": 2,
+     "caption": "HP Online Store only · ships **Dec 1**"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "01 / 06 · HP CLAIM · FP4 PEAK",
+   "title": "**1 petaflop** AI?",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/hp_car2.jpg",
+     "fit": "cover",
+     "label": "RTX Spark N1X"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/hp_frontright_cut.png",
+     "fit": "contain",
+     "label": "OmniBook Ultra 16"
+    }
+   ],
+   "items": [
+    [
+     "128GB",
+     "unified memory వరకు"
+    ],
+    [
+     "1 PFLOP",
+     "FP4 AI · peak number"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "ఇంత ధర ఎందుకంటే, ఇందులో NVIDIA RTX Spark N1X platform ఉంది. నూట ఇరవై ఎనిమిది GB వరకు, unified memory కూడా.",
+     "show": 1,
+     "caption": "Up to **128GB** unified memory"
+    },
+    {
+     "say": "HP చెప్తున్న పెద్ద number, ఒక petaflop AI performance.",
+     "show": 2,
+     "mood": "wow"
+    },
+    {
+     "say": "కానీ ఒక విషయం గుర్తుంచుకోండి. అది FP4 అనే, తక్కువ precision number. అంటే peak AI number, రోజువారీ speed కాదు.",
+     "show": 2,
+     "mood": "think",
+     "caption": "FP4 = low precision · **peak**, not everyday speed"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "01 / 06 · CONFIRMED SPECS",
+   "title": "Screen, **battery**, ports",
+   "image": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/hp_static.jpg",
+    "fit": "contain"
+   },
+   "items": [
+    "16\" **3K OLED** · 120Hz touch",
+    "**99Wh** battery · 140W GaN charger",
+    "Wi-Fi 7 · 5MP IR camera",
+    "HDMI 2.1 · 2x USB-C · 2x USB-A"
+   ],
+   "beats": [
+    {
+     "say": "Screen, పదహారు inch 3K OLED touchscreen. నూట ఇరవై Hz, refresh rate.",
+     "show": 1
+    },
+    {
+     "say": "Battery, తొంభై తొమ్మిది watt hour. దాంతో పాటు, నూట నలభై watt GaN charger వస్తుంది.",
+     "show": 2
+    },
+    {
+     "say": "Wi-Fi 7, ఐదు మెగాపిక్సెల్ IR camera, HDMI 2.1 కూడా ఉన్నాయి. కానీ battery life ఎన్ని గంటలు అనేది, HP చెప్పలేదు.",
+     "show": 4,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "02 / 06 · INDIA LAUNCH · BEEBOM",
+   "title": "HMD Rise: **₹9,999**",
+   "items": [
+    [
+     "₹9,999",
+     "Day 1 price · offers తో"
+    ],
+    [
+     "Dec 2",
+     "Flipkart లో sale"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు పూర్తిగా వేరే side. HMD Rise, India లో launch అయింది.",
+     "show": 0,
+     "mood": "point"
+    },
+    {
+     "say": "దీని ధర, తొమ్మిది వేల తొమ్మిది వందల తొంభై తొమ్మిది రూపాయలు. ఇది offers తో కలిపి, Day 1 ధర.",
+     "show": 1,
+     "mood": "wow",
+     "caption": "4GB + 64GB · Day 1 price (after offers): **₹9,999**"
+    },
+    {
+     "say": "Sale, డిసెంబర్ రెండు నుంచి, Flipkart లో మాత్రమే.",
+     "show": 2
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "02 / 06 · SPECS · BEEBOM",
+   "title": "**Indus AI**: 22 భాషలు",
+   "items": [
+    "**Indus AI**: 22 Indian languages",
+    "Unisoc 9863A · 6.5\" screen",
+    "13MP rear · 5MP front",
+    "**5,000mAh** · charger box లోనే",
+    "**4G only** · Android 16 Go"
+   ],
+   "beats": [
+    {
+     "say": "దీని అసలు highlight, Sarvam AI వాళ్ళ Indus AI assistant. ఇరవై రెండు Indian languages సపోర్ట్ చేస్తుంది.",
+     "show": 1,
+     "mood": "wow"
+    },
+    {
+     "say": "Unisoc 9863A chip, ఆరు పాయింట్ ఐదు inch screen. పదమూడు మెగాపిక్సెల్ rear camera, ఐదు మెగాపిక్సెల్ front camera.",
+     "show": 3
+    },
+    {
+     "say": "ఐదు వేల mAh battery, box లోనే charger. కానీ ఇది 4G phone మాత్రమే, 5G లేదు.",
+     "show": 5,
+     "mood": "oops"
+    },
+    {
+     "say": "Android 16 Go edition, రెండు సంవత్సరాల security updates. మొదటిసారి smartphone వాడే వాళ్ళకి, ఇది సరిపోతుంది.",
+     "show": 5,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "03 / 06 · CONFIRMED · WHATSAPP BLOG · NOV 26",
+   "title": "WhatsApp లోనే **travel eSIM**",
+   "image": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/wa_og.jpg",
+    "fit": "contain"
+   },
+   "items": [
+    "విదేశాలకు వెళ్ళే ముందు",
+    "App లోనే **data eSIM** కొనండి",
+    "Land అయ్యాక: **అదే number** తో WhatsApp"
+   ],
+   "beats": [
+    {
+     "say": "తర్వాత, WhatsApp నుంచి ఒక useful news. విదేశాలకు వెళ్ళేవాళ్ళ కోసం, travel eSIM.",
+     "show": 0
+    },
+    {
+     "say": "App నుంచి బయటకు వెళ్ళకుండానే, కొన్ని tap లతో, data eSIM కొని install చేసుకోవచ్చు అని WhatsApp చెప్పింది.",
+     "show": 1
+    },
+    {
+     "say": "Land అయిన తర్వాత, మీ అదే phone number తో WhatsApp వాడొచ్చు. Airport లో SIM కోసం వెతకాల్సిన పని లేదు, roaming charges భయం లేదు.",
+     "show": 3,
+     "mood": "cool"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "03 / 06 · CONFIRMED · WHATSAPP BLOG",
+   "title": "Partner లో **Jio**!",
+   "image": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/wa_og.jpg",
+    "fit": "contain"
+   },
+   "items": [
+    "Partners: **Jio**, Verizon, Smart Axiata, Smart Communications",
+    "Rollout: select countries లో, త్వరలో",
+    "ధరలు, countries list: **ఇంకా చెప్పలేదు**"
+   ],
+   "beats": [
+    {
+     "say": "ఇందులో మనకి interesting విషయం, partner లలో Jio పేరు ఉంది. Verizon, Smart Axiata, Smart Communications కూడా ఉన్నాయి.",
+     "show": 1,
+     "mood": "wow"
+    },
+    {
+     "say": "త్వరలో కొన్ని దేశాల్లో rollout మొదలవుతుంది. కానీ ధరలు ఎంత, India users కి ఎప్పుడు, ఇవి ఇంకా WhatsApp చెప్పలేదు.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "04 / 06 · CONFIRMED · iQOO INDIA",
+   "title": "iQOO 16: **Coming Soon**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/q16_a.jpg",
+     "fit": "contain",
+     "label": "iQOO 16 · Built for Builders"
+    }
+   ],
+   "items": [
+    "Snapdragon 8 Elite Extreme Gen 6",
+    "OriginOS 7",
+    "Amazon India microsite live"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు flagship fans కోసం. iQOO 16 Amazon India microsite, మళ్ళీ live అయింది.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "iQOO India site లో కూడా, Built for Builders అనే tagline తో, Coming Soon page ఉంది.",
+     "show": 3
+    },
+    {
+     "say": "Confirm అయినవి రెండు. Snapdragon 8 Elite Extreme Gen 6 chip, OriginOS 7 software.",
+     "show": 2,
+     "caption": "Snapdragon 8 Elite Extreme Gen 6 · **OriginOS 7**"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "04 / 06 · CONFIRMED + RUMOUR",
+   "title": "India కి **ఎప్పుడు?**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/q16_a.jpg",
+     "fit": "contain",
+     "label": "iQOO 16"
+    }
+   ],
+   "items": [
+    [
+     "Dec 8",
+     "Malaysia launch · confirmed"
+    ],
+    [
+     "Dec 15-17?",
+     "India · tipster"
+    ],
+    [
+     "~₹1 లక్ష?",
+     "India price · estimate"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "Malaysia లో, డిసెంబర్ ఎనిమిదిన launch confirm అయింది. Pre bookings కూడా మొదలయ్యాయి.",
+     "show": 1
+    },
+    {
+     "say": "India date మాత్రం, iQOO ఇంకా చెప్పలేదు. Tipster Abhishek Yadav, డిసెంబర్ పదిహేను నుంచి పదిహేడు మధ్య అంటున్నారు. ఇంకో report అయితే, జనవరి అంటోంది.",
+     "show": 2,
+     "mood": "think",
+     "caption": "India: **Dec 15-17?** (tipster) · Jan 2027? (report)"
+    },
+    {
+     "say": "China లో దీని ధర, ఐదు వేల తొమ్మిది వందల తొంభై తొమ్మిది yuan. అందుకే India లో, దాదాపు లక్ష రూపాయల దగ్గర ఉండొచ్చని అంచనా. ఇది rumour మాత్రమే.",
+     "show": 3,
+     "caption": "China: CNY 5,999 · India: **~₹1 lakh?** (estimate)"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "05 / 06 · CONFIRMED · OPPO INDIA",
+   "title": "K13x, F29 కి **ColorOS 17**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/o_f29_color.jpg",
+     "fit": "cover",
+     "label": "OPPO F29 5G"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/o_cos_pilot.jpg",
+     "fit": "contain",
+     "label": "ColorOS 17 · AI Mind Pilot"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/o_f29_list_cut.png",
+     "fit": "contain",
+     "label": "OPPO F29 5G"
+    }
+   ],
+   "items": [
+    "OPPO K13x 5G",
+    "OPPO F29 5G",
+    "Stable ColorOS 17"
+   ],
+   "beats": [
+    {
+     "say": "OPPO K13x 5G, లేదా OPPO F29 5G వాడుతున్నారా? మీకు ఒక good news.",
+     "show": 2,
+     "mood": "happy"
+    },
+    {
+     "say": "ఈ రెండు phones కి, India లో stable ColorOS 17 update మొదలైంది.",
+     "show": 3
+    },
+    {
+     "say": "ముందు beta users కి, తర్వాత అందరికీ OTA గా, batches లో వస్తుంది.",
+     "show": 3,
+     "caption": "Release candidate first → **OTA** in batches"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "05 / 06 · WHAT'S NEW · OPPO",
+   "title": "ఏం **కొత్తగా** వస్తుంది?",
+   "image": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-11-28-long/imgm/o_cos_pilot.jpg",
+    "fit": "contain"
+   },
+   "items": [
+    "**Living Flow** design",
+    "Smooth animations",
+    "AI tools · phone ని బట్టి",
+    "Settings → System & update → **Software update**"
+   ],
+   "beats": [
+    {
+     "say": "కొత్తగా, Living Flow design వస్తుంది. lock screen clock, panels, touch కి సహజంగా స్పందిస్తాయి.",
+     "show": 1
+    },
+    {
+     "say": "Animation ఇంకా smooth గా ఉంటాయి. AI tools కూడా ఉన్నాయి. కానీ అన్ని features, రెండు phones కీ రావు.",
+     "show": 3,
+     "mood": "think"
+    },
+    {
+     "say": "Update కోసం, Settings లో System and update, తర్వాత Software update చూడండి.",
+     "show": 4,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "06 / 06 · RUMOUR · NOT CONFIRMED",
+   "title": "realme **17 Ultra** India కి?",
+   "items": [
+    [
+     "9,000mAh?",
+     "100W charging · rumour"
+    ],
+    [
+     "200MP?",
+     "120x zoom వరకు · rumour"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "చివరగా ఒక leak. realme 17 Ultra, India కి వస్తోందని, tipster Abhishek Yadav చెప్తున్నారు.",
+     "show": 0,
+     "mood": "think"
+    },
+    {
+     "say": "realme number series లో, ఇది మొదటి Ultra phone అవుతుంది. పన్నెండు GB RAM, Silver, Red colours అని ఆయన చెప్పారు.",
+     "show": 0,
+     "caption": "RMX5341 · 12GB · 256/512GB · Silver, Red (tipster)"
+    },
+    {
+     "say": "Rumours ప్రకారం, తొమ్మిది వేల mAh battery, వంద watt charging, రెండు వందల మెగాపిక్సెల్ camera. కానీ ఇవేవీ, realme confirm చేయలేదు.",
+     "show": 2,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "KONALA VADDA? VERDICT",
+   "title": "ఇవాళ్టి **verdict**",
+   "items": [
+    "**AI developer?** OmniBook Ultra 16: BUY",
+    "**మిగతా అందరికీ?** HP: SKIP",
+    "**Basic phone కావాలా?** HMD Rise: BUY",
+    "**Flagship?** iQOO 16 కోసం WAIT"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు ఇవాళ్టి verdict. AI models ని, సొంత laptop లో run చేసే developer అయితే, OmniBook Ultra 16 చూడొచ్చు.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "కానీ మామూలు users కి, ఐదున్నర లక్షలు చాలా ఎక్కువ. Skip చేయండి.",
+     "show": 2,
+     "mood": "oops"
+    },
+    {
+     "say": "ఇంట్లో పెద్దవాళ్ళకి, ఒక simple phone కావాలంటే, HMD Rise మంచి option. 5G అవసరం లేకపోతేనే.",
+     "show": 3
+    },
+    {
+     "say": "Flagship కొనాలనుకుంటే, కొన్ని రోజులు ఆగండి. iQOO 16 India ధర చూసి, decide చేయండి.",
+     "show": 4,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "మరి మీరు **కొంటారా**, వద్దా?",
+   "sub": "youtube.com/@KonalaVadda",
+   "beats": [
+    {
+     "say": "మరి మీరైతే, పది వేల phone కొంటారా, లేక flagship కోసం ఆగుతారా? కామెంట్ లో మీ verdict చెప్పండి.",
+     "mood": "happy"
+    },
+    {
+     "say": "నిన్నటి video లో, HyperOS 4 update ఎప్పుడు వస్తుందో చెప్పాను, అది కూడా చూడండి. Subscribe చేయండి, రేపు మళ్ళీ కలుద్దాం!",
+     "mood": "happy",
+     "gesture": "thumbs"
+    }
+   ]
+  }
+ ]
+}
