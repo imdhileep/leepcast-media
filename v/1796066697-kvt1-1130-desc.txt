@@ -1,0 +1,24 @@
+Latest Weekly Gadget Roundup (long video): https://youtu.be/Ew63hfe1hJg
+
+Laptop లో కొత్తది copy చేస్తే ముందుది పోతుందా? Windows 11 లో Windows key + V నొక్కండి: clipboard history.
+
+Confirmed (Microsoft Support)
+- మొదటిసారి Windows key + V నొక్కి Turn on చేయండి (లేదా Settings, System, Clipboard)
+- చివరి 25 copied items వరకు list లో ఉంటాయి (text, links, images)
+- Restart చేస్తే list clear అవుతుంది, pin చేసినవి మాత్రం ఉంటాయి
+మీరు రోజుకి ఎన్నిసార్లు copy, paste చేస్తారు? Comment లో చెప్పండి.
+
+Full Telugu post: https://leepcast.com/gadgets/windows-11-clipboard-history-trick
+
+Amazon.in links:
+• Windows 11 laptop (HP Professional 15, 2026): https://www.amazon.in/dp/B0GHSN1N24?tag=dhileepkumar-21
+ధరలు మారుతూ ఉంటాయి, కొనే ముందు check చేయండి.
+As an Amazon Associate I earn from qualifying purchases.
+
+Sources
+https://support.microsoft.com/en-us/windows/clipboard-in-windows-c436501e-985d-1c8d-97ea-fe46ddf338c6
+https://www.microsoft.com/en-us/windows/tips/clipboard-history
+
+Images & video: Microsoft official (Windows tips page). Hands-on review కాదు, official info ఆధారంగా explain చేశాను.
+
+#Windows11 #TechTricks #TeluguTech
