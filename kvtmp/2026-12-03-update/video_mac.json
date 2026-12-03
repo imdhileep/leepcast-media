@@ -1,0 +1,757 @@
+{
+ "out": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/kv-update-2026-12-03.mp4",
+ "format": "landscape",
+ "theme": "konala",
+ "cohost": false,
+ "brand": "KONALA VADDA?",
+ "segment": "UPDATE EXPLAINED",
+ "site": "youtube.com/@KonalaVadda",
+ "lid": {
+  "text": "?",
+  "color": "#FFC83D"
+ },
+ "lang": "te",
+ "tts": "indicf5",
+ "captions": true,
+ "music": true,
+ "voice_files": "/Users/dk/indic-tts/kv_runs/2026-12-03-update",
+ "thumb": {
+  "text": "ONE UI 9",
+  "text2": "మీ Galaxy కి వచ్చిందా?",
+  "tag": "UPDATE LIST",
+  "mood": "wow",
+  "pose": "point",
+  "image": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26u_cut.png",
+  "from": "UI 8",
+  "to": "UI 9"
+ },
+ "scenes": [
+  {
+   "kind": "hero",
+   "kicker": "CONFIRMED · SAMSUNG NEWSROOM",
+   "title": "**One UI 9**: మీ Galaxy కి వచ్చిందా?",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26u_cut.png",
+     "fit": "contain",
+     "label": "Galaxy S26 Ultra"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/dl3.jpg",
+     "fit": "contain",
+     "label": "Now Nudge"
+    }
+   ],
+   "clip": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/clip_fancam.mp4",
+    "from": 0.0
+   },
+   "items": [
+    "Android 17 based",
+    "Rollout: Sept 16 నుంచి",
+    "India: దశలవారీగా"
+   ],
+   "beats": [
+    {
+     "say": "మీ దగ్గర Samsung Galaxy phone ఉందా? One UI 9 update, మీ phone కి వచ్చిందా, లేక ఇంకా wait చేయాలా?",
+     "show": 0,
+     "mood": "wow",
+     "gesture": "open",
+     "caption": "మీ Galaxy కి **One UI 9** వచ్చిందా?"
+    },
+    {
+     "say": "India లో ఎవరికి వచ్చింది, ఎవరికి pending, ఎవరికి అసలు రాదు, full list ఈ video లో ఉంది. మీ phone ఈ list లో ఉందా? చివరి వరకు చూడండి.",
+     "show": 1,
+     "mood": "point",
+     "caption": "Full India list: **వచ్చింది · pending · రాదు**"
+    },
+    {
+     "say": "ముందు basics. One UI 9, Android 17 మీద తయారైన Samsung update. Official rollout, సెప్టెంబర్ పదహారు నుంచి మొదలైంది.",
+     "show": 2
+    },
+    {
+     "say": "కొత్త features ఏంటి, ఎలా update చేయాలి, ఇంకా నా verdict కూడా చెప్తాను.",
+     "show": 3,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "CONFIRMED · SAMSUNG NEWSROOM · DEBUT: Z FOLD8 / FLIP8",
+   "title": "Rollout **order**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26u_cut.png",
+     "fit": "contain",
+     "label": "Galaxy S26 Ultra"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26_cut.png",
+     "fit": "contain",
+     "label": "Galaxy S26"
+    }
+   ],
+   "items": [
+    [
+     "S26",
+     "Sept 16 నుంచి"
+    ],
+    [
+     "మిగతావి",
+     "gradually"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "Samsung newsroom ప్రకారం, One UI 9 ముందు, కొత్త Galaxy Z Fold8, Z Flip8 లో వచ్చింది.",
+     "show": 0
+    },
+    {
+     "say": "తర్వాత, సెప్టెంబర్ పదహారు నుంచి, Galaxy S26, S26 plus, S26 Ultra కి stable update మొదలైంది.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "మిగతా Galaxy phones కి, gradually వస్తుందని మాత్రమే Samsung చెప్పింది. India కోసం phone wise dates, Samsung ఇంకా publish చేయలేదు.",
+     "show": 2,
+     "mood": "think",
+     "caption": "India phone-wise dates: **Samsung చెప్పలేదు**"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "01",
+   "title": "కొత్తగా **ఏమొచ్చింది?**",
+   "sub": "Samsung official changelog",
+   "beats": [
+    {
+     "say": "సరే, ముందు కొత్తగా ఏమొచ్చిందో చూద్దాం. ఇవన్నీ Samsung official changelog నుంచే.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "CONFIRMED · GALAXY AI · ఎంపిక చేసిన MODELS",
+   "title": "**My FanCam**: మీ మనిషినే follow",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/fancam.jpg",
+     "fit": "cover",
+     "label": "My FanCam"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26fe_fancam.jpg",
+     "fit": "cover",
+     "label": "My FanCam"
+    }
+   ],
+   "clip": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/clip_fancam.mp4",
+    "from": 1.0
+   },
+   "items": [
+    "ఒక మనిషిని select",
+    "Auto center + reframe",
+    "Samsung Account కావాలి"
+   ],
+   "beats": [
+    {
+     "say": "మొదటిది, నాకు బాగా నచ్చిన feature, My FanCam. Video లో ఒక మనిషిని select చేస్తే, ఆ మనిషినే follow చేస్తుంది.",
+     "show": 1,
+     "mood": "wow"
+    },
+    {
+     "say": "ఆ మనిషి కదిలినా, frame మధ్యలోనే ఉంచి, video ని reframe చేస్తుంది. Stage మీద పిల్లల program, లేదా cricket match, చాలా useful.",
+     "show": 2,
+     "mood": "cool"
+    },
+    {
+     "say": "కానీ ఇది Galaxy AI feature. Samsung Account login కావాలి, ప్రతి video లో పని చేస్తుందని, Samsung guarantee ఇవ్వలేదు.",
+     "show": 3,
+     "mood": "think",
+     "caption": "Samsung Account · **accuracy guarantee లేదు**"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "CONFIRMED · NOW BRIEF · NOW NUDGE",
+   "title": "**Now Nudge**, Now Brief cards",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/dl3.jpg",
+     "fit": "contain",
+     "label": "Now Nudge"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/nowbrief.jpg",
+     "fit": "contain",
+     "label": "Now Brief cards"
+    }
+   ],
+   "clip": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/clip_nowbrief.mp4",
+    "from": 0.0
+   },
+   "items": [
+    "Chat లో plan → calendar",
+    "Brief లో మీ cards",
+    "Interpreter: Thread View"
+   ],
+   "beats": [
+    {
+     "say": "రెండో feature పేరు, Now Nudge. Friends తో chat లో plan చేస్తుంటే, reservation details, లేదా share చేసిన location ని, అక్కడే save చేసుకోమని suggest చేస్తుంది.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "Now Brief లో, health, weather, video లాంటి cards ని, మీకు నచ్చినట్టు తయారు చేసుకోవచ్చు.",
+     "show": 2
+    },
+    {
+     "say": "Interpreter లో కొత్త Thread View వచ్చింది. Translate అయిన మాటల్ని, chat లాగా scroll చేసి చూడొచ్చు.",
+     "show": 3,
+     "mood": "cool"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "CONFIRMED · SAMSUNG NEWSROOM · GALAXY AI",
+   "title": "ఇంకా **3 AI** upgrades",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26fe_display.jpg",
+     "fit": "contain",
+     "label": "Galaxy S26 FE"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26u_cut.png",
+     "fit": "contain",
+     "label": "Galaxy S26 Ultra"
+    }
+   ],
+   "items": [
+    "**Creative Studio**: events కి image ideas",
+    "**Document Scan**: వంగిన pages కూడా",
+    "**Voice Recorder**: headings, tables తో summary"
+   ],
+   "beats": [
+    {
+     "say": "ఇంకా మూడు చిన్న, కానీ useful upgrades ఉన్నాయి. Creative Studio, friend birthday లాంటి events కి, image ideas suggest చేస్తుంది.",
+     "show": 1
+    },
+    {
+     "say": "Document Scan లో, వంగిన book pages, మడత పడిన papers కూడా, బాగా scan అవుతాయని Samsung చెప్తోంది.",
+     "show": 2
+    },
+    {
+     "say": "Voice Recorder summaries, ఇప్పుడు headings, tables తో, clear గా వస్తాయి. College students కి, office meetings కి, ఇది బాగా పనికొస్తుంది.",
+     "show": 3,
+     "mood": "cool"
+    },
+    {
+     "say": "కానీ గుర్తుపెట్టుకోండి, ఇవి కూడా Galaxy AI features. మీ model లో ఉంటాయో లేదో, update తర్వాత చూడండి.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "CONFIRMED · CHANGELOG · అన్ని PHONES లో",
+   "title": "Daily use లో **మార్పులు**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26fe_display.jpg",
+     "fit": "contain",
+     "label": "Galaxy S26 FE"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26fe_main.jpg",
+     "fit": "cover",
+     "label": "Galaxy S26 FE"
+    }
+   ],
+   "items": [
+    "Quick panel: sliders **resize**",
+    "Lock down: Volume down + Side",
+    "Location వాడితే **blue** dot",
+    "కొత్త Lock screen clock"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు అందరికీ వచ్చే మార్పులు. Quick panel ఇంకా customise చేయొచ్చు. Brightness, volume sliders, media player size మార్చుకోవచ్చు.",
+     "show": 1
+    },
+    {
+     "say": "Phone ని వెంటనే lock down చేయాలంటే, Volume down, Side button కలిపి నొక్కి పట్టుకోండి. తర్వాత unlock కి, fingerprint, face పని చేయవు.",
+     "show": 2,
+     "mood": "cool",
+     "caption": "Volume down + Side = **Lock down**"
+    },
+    {
+     "say": "ఏదైనా app మీ location వాడితే, పైన blue indicator కనిపిస్తుంది. Lock screen clock కూడా కొత్తగా మారింది.",
+     "show": 4
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "CONFIRMED · SECURITY · SCAM DETECTION INDIA",
+   "title": "Safety: **Scam Detection** India లో",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/dl4.jpg",
+     "fit": "contain",
+     "label": "Now Brief: create card"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/nowbrief.jpg",
+     "fit": "contain",
+     "label": "Now Brief"
+    }
+   ],
+   "items": [
+    "**Warranty and care**: Settings లోనే",
+    "Security alerts: **Now Brief** లో",
+    "AI **Privacy alerts** (S23+ flagships)",
+    "**Scam Detection**: Japan, Canada, **India**"
+   ],
+   "beats": [
+    {
+     "say": "Settings లో కొత్తగా, Warranty and care menu. Warranty చూడొచ్చు, diagnostics run చేయొచ్చు, service కూడా book చేయొచ్చు.",
+     "show": 1
+    },
+    {
+     "say": "Malware, unknown apps, అనవసర permissions గురించి alerts, ఇప్పుడు Now Brief లోనే వస్తాయి.",
+     "show": 2
+    },
+    {
+     "say": "AI privacy alerts మాత్రం, S23 నుంచి S26 వరకు, foldables, కొన్ని Tab S models లోనే అని Samsung చెప్పింది.",
+     "show": 3,
+     "mood": "think",
+     "caption": "Privacy alerts: **flagships మాత్రమే**"
+    },
+    {
+     "say": "మనకు good news ఏంటంటే, Scam Detection, India కి కూడా వస్తుందని, Samsung newsroom లో clear గా ఉంది.",
+     "show": 4,
+     "mood": "happy",
+     "caption": "Scam Detection: **India** ✓"
+    },
+    {
+     "say": "రోజూ scam calls, fake messages వచ్చే మన India లో, నా దృష్టిలో, ఈ update లో అతి ముఖ్యమైన మార్పు ఇదే. ఇది ఎప్పటి నుంచి, ఏ phones లో వస్తుందో, Samsung ఇంకా చెప్పలేదు.",
+     "show": 4,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "CONFIRMED · CHANGELOG · SAMSUNG HEALTH",
+   "title": "Samsung **Health** కొత్త look",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/health_card.jpg",
+     "fit": "contain",
+     "label": "Now Brief: wellness card"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26fe_display.jpg",
+     "fit": "contain",
+     "label": "Galaxy S26 FE"
+    }
+   ],
+   "items": [
+    "Cards resize + group",
+    "Camera తో meals log",
+    "Heart score · Cardio load · Hearing tracker"
+   ],
+   "meta": "CONFIRMED · Source: doc.samsungmobile.com (Galaxy M35, Galaxy S24 release notes)",
+   "beats": [
+    {
+     "say": "Samsung Health app పూర్తిగా కొత్తగా మారింది. Cards ని resize చేసి, group చేసుకోవచ్చు. Meals ని camera తో log చేయొచ్చు.",
+     "show": 1
+    },
+    {
+     "say": "Daily heart score, cardio load, ఇంకా పెద్ద sounds నుంచి చెవులను కాపాడే Hearing tracker కూడా వచ్చాయి.",
+     "show": 3,
+     "mood": "wow"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "CONFIRMED · SAMSUNG CHANGELOGS · M35 vs S24",
+   "title": "Budget phone కి **అన్నీ రావు**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26_cut.png",
+     "fit": "contain",
+     "label": "Galaxy S series"
+    }
+   ],
+   "items": [
+    [
+     "S24",
+     "Galaxy AI section ✓"
+    ],
+    [
+     "M35",
+     "Galaxy AI section ✗"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "ఇక్కడే twist ఉంది. Galaxy S24 changelog లో, Now Nudge, My FanCam లాంటి Galaxy AI section ఉంది.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "కానీ Galaxy M35 changelog లో, ఆ Galaxy AI section లేదు. Health, quick panel, security మార్పులు మాత్రమే ఉన్నాయి.",
+     "show": 2,
+     "mood": "oops",
+     "caption": "M35 changelog: **Galaxy AI section లేదు**"
+    },
+    {
+     "say": "అంటే, ఒకే One UI 9 అయినా, మీ phone model ని బట్టి features మారుతాయి. ఇది గుర్తుపెట్టుకోండి.",
+     "show": 2,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "02",
+   "title": "India లో **ఎవరికి వచ్చింది?**",
+   "sub": "S · Z · A · M · F series",
+   "beats": [
+    {
+     "say": "ఇప్పుడు అసలు ప్రశ్న. India లో ఇప్పటికి, ఏ phones కి వచ్చింది?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "SAMSUNG MEMBERS INDIA · USER LIST · NOT OFFICIAL",
+   "title": "Flagships: **వచ్చేసింది**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26u_cut.png",
+     "fit": "contain",
+     "label": "Galaxy S26 Ultra"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/tab_s12.jpg",
+     "fit": "contain",
+     "label": "Tab S12: One UI 9 తో India launch"
+    }
+   ],
+   "items": [
+    "**S26** · S26+ · S26 Ultra · S26 FE",
+    "**S25** series · S25 Edge · S25 FE",
+    "**S24** series · S24 FE · **S23** series",
+    "**Fold** 5-8 · **Flip** 5-8 · Flip 7 FE"
+   ],
+   "beats": [
+    {
+     "say": "Samsung official India list ఇవ్వలేదు. అందుకే, Samsung Members India community లో, users update చేస్తున్న list చూశాను. ఇది official కాదు, గుర్తుపెట్టుకోండి.",
+     "show": 0,
+     "mood": "think",
+     "caption": "Samsung Members India users list · **not official**"
+    },
+    {
+     "say": "ఆ list ప్రకారం, S26 series, S26 FE, ఇంకా S25 series మొత్తానికి, India లో వచ్చేసింది.",
+     "show": 2
+    },
+    {
+     "say": "S24 series, S24 FE, S23 series కి కూడా వచ్చింది. S24 కి, Samsung changelog లో, అక్టోబర్ పన్నెండు date ఉంది.",
+     "show": 3,
+     "caption": "S24 changelog: **Oct 12, 2026**"
+    },
+    {
+     "say": "Foldables లో, Fold 5 నుంచి Fold 8 వరకు, Flip 5 నుంచి Flip 8 వరకు, అన్నింటికీ వచ్చింది.",
+     "show": 4,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "SAMSUNG MEMBERS INDIA · USER LIST · NOT OFFICIAL",
+   "title": "A series: **వచ్చేసింది**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26fe_main.jpg",
+     "fit": "cover",
+     "label": "Galaxy S26 FE"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26fe_fancam.jpg",
+     "fit": "cover",
+     "label": "My FanCam"
+    }
+   ],
+   "items": [
+    "**A57** · A56 · A55 · A54",
+    "**A37** · A36 · A35 · A34",
+    "**A27** · A26 · A25 · A17 · A15",
+    "**A07** · A06 5G · A08 4G"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు A series. India లో చాలా మంది దగ్గర ఉండేవి ఇవే. A57, A56, A55, A54 కి వచ్చింది.",
+     "show": 1
+    },
+    {
+     "say": "ఇంకా, A37, A36, A35, A34 కి కూడా వచ్చింది. A35 update, దాదాపు రెండు పాయింట్ ఏడు GB ఉందని reports చెప్తున్నాయి.",
+     "show": 2,
+     "caption": "A35: ~**2.7 GB** (report)"
+    },
+    {
+     "say": "ఆ తర్వాత, A27, A26, A25, A17, A15 కి వచ్చింది. ఇంకా budget లో, A07, A06 5G, A08 కి కూడా వచ్చినట్టు, users list లో ఉంది.",
+     "show": 4
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "SAMSUNG MEMBERS INDIA · USER LIST · NOT OFFICIAL",
+   "title": "M & F series: **వచ్చేసింది**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/dl3.jpg",
+     "fit": "contain",
+     "label": "Now Nudge"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/health_card.jpg",
+     "fit": "contain",
+     "label": "Now Brief"
+    }
+   ],
+   "items": [
+    "**M56** · M47 · M36 · M35 · M34",
+    "**M17** · M17e · M07 · M08 · M06",
+    "**F70 Pro** · F70e · F56 · F54 · F36",
+    "**F34** · F17 · F07 · F08 · F06"
+   ],
+   "beats": [
+    {
+     "say": "M series లో, M56, M47, M36, M35, M34 కి వచ్చింది. M35 కి, Samsung changelog లో, అక్టోబర్ ఇరవై తొమ్మిది date ఉంది.",
+     "show": 1,
+     "caption": "M35 changelog: **Oct 29, 2026**"
+    },
+    {
+     "say": "ఇంకా budget లో, M17, M17e, M07, M08, M06 కి కూడా వచ్చినట్టు list లో ఉంది.",
+     "show": 2
+    },
+    {
+     "say": "F series లో, F70 Pro, F70e, F56, F54, F36, F34, F17, ఇంకా F07, F08, F06. ఈ phones అన్నింటికీ వచ్చిందని, users list చెప్తోంది.",
+     "show": 4
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "SAMSUNG MEMBERS INDIA · USER LIST · NOT OFFICIAL",
+   "title": "ఇంకా **pending**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/fancam.jpg",
+     "fit": "cover",
+     "label": "My FanCam"
+    }
+   ],
+   "items": [
+    "**A16** 5G · A24",
+    "**M55** · M55s · M54 · M16 · M15",
+    "**F55** · F16 · F15",
+    "**S23 FE**: ఇంకా రాలేదు"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు ఇంకా pending ఉన్న phones. A16 5G, A24 ఇంకా wait చేస్తున్నాయి.",
+     "show": 1,
+     "mood": "oops"
+    },
+    {
+     "say": "M55, M55s, M54, M16, M15. ఇంకా F55, F16, F15 కి కూడా, India లో ఇంకా రాలేదని users చెప్తున్నారు.",
+     "show": 3
+    },
+    {
+     "say": "S23 FE కి కూడా ఇంకా రాలేదు. Samsung దీనికి ఎలాంటి date చెప్పలేదు. ఇవన్నీ, eligible అయితే, gradually రావాలి.",
+     "show": 4,
+     "mood": "think",
+     "caption": "S23 FE: **date లేదు**"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "SAMSUNG POLICY · S22 = 4 ANDROID UPGRADES",
+   "title": "S22 కి **రాదు**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26_cut.png",
+     "fit": "contain",
+     "label": "Galaxy S series"
+    }
+   ],
+   "items": [
+    [
+     "4/4",
+     "S22: Android 13 → 16 పూర్తి"
+    ],
+    [
+     "Security",
+     "updates మాత్రమే"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "ఇక S22 series ఉన్నవాళ్ళకి, bad news. Samsung, S22 కి నాలుగు Android upgrades promise చేసింది.",
+     "show": 0,
+     "mood": "oops"
+    },
+    {
+     "say": "Android 12 తో వచ్చిన S22 కి, Android 16 తోనే ఆ నాలుగు పూర్తయ్యాయి. అందుకే, Android 17 ఆధారిత One UI 9, S22 కి రాదని reports చెప్తున్నాయి.",
+     "show": 1,
+     "mood": "think",
+     "caption": "S22: 4 upgrades **పూర్తి**"
+    },
+    {
+     "say": "Samsung ఈ విషయాన్ని separate గా announce చేయలేదు, కానీ policy ప్రకారం, ఇది expected.",
+     "show": 2
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "HOW TO UPDATE",
+   "title": "ఎలా **update** చేయాలి?",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/dl4.jpg",
+     "fit": "contain",
+     "label": "One UI 9"
+    }
+   ],
+   "items": [
+    "**Settings** open చేయండి",
+    "**Software update**",
+    "**Download and install**",
+    "Wi-Fi + battery charge + backup"
+   ],
+   "beats": [
+    {
+     "say": "Update ఎలా check చేయాలి? Settings open చేసి, కిందకు వెళ్ళి, Software update మీద tap చేయండి.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "తర్వాత Download and install నొక్కండి. Update ఉంటే, అక్కడే download అవుతుంది.",
+     "show": 3
+    },
+    {
+     "say": "ఇది పెద్ద update. కొన్ని phones కి, రెండు నుంచి మూడు GB దాకా ఉందని reports చెప్తున్నాయి. అందుకే, Wi-Fi లో ఉండండి, battery ఛార్జ్ చేయండి, photos backup తీసుకోండి.",
+     "show": 4,
+     "mood": "happy",
+     "gesture": "thumbs"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "TIPS · SOFTWARE UPDATE",
+   "title": "Update **రాలేదా?**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/nowbrief.jpg",
+     "fit": "contain",
+     "label": "One UI 9"
+    }
+   ],
+   "items": [
+    "**Download and install**: మీరే check చేయండి",
+    "**Auto download over Wi-Fi**: on",
+    "Region, carrier ని బట్టి **రోజులు మారొచ్చు**"
+   ],
+   "beats": [
+    {
+     "say": "Notification ఇంకా రాలేదా? కొంతమందికి notification late గా వస్తుంది. అందుకే, Software update లో, Download and install ని, మీరే ఒకసారి నొక్కి చూడండి.",
+     "show": 1
+    },
+    {
+     "say": "అదే menu లో, Auto download over Wi-Fi అనే option ఉంటుంది. అది on చేస్తే, update వచ్చిన వెంటనే, Wi-Fi లో download అవుతుంది.",
+     "show": 2,
+     "mood": "cool"
+    },
+    {
+     "say": "మీ friend కి వచ్చి, మీకు రాలేదా? ఒకే model అయినా, region, carrier ని బట్టి, rollout వేరే రోజుల్లో రావొచ్చని, Samsung నే చెప్తోంది.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "KONALA VADDA? VERDICT",
+   "title": "Update **చేయాలా?**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-03-update/img/s26u_cut.png",
+     "fit": "contain",
+     "label": "Galaxy S26 Ultra"
+    }
+   ],
+   "items": [
+    "**Notification వచ్చిందా?** Backup తీసి: UPDATE",
+    "**Pending list లో ఉందా?** కొన్ని వారాలు: WAIT",
+    "**S22 / పాత phone?** One UI 9 రాదు",
+    "**కొత్త phone?** Update promise చూసి కొనండి"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు నా verdict. Notification వచ్చిందా? నేను అయితే, backup తీసుకుని, వెంటనే update చేస్తాను. Scam Detection, lock down, Health మార్పులు, ఇవన్నీ daily use లో పనికొస్తాయి.",
+     "show": 1,
+     "mood": "happy"
+    },
+    {
+     "say": "Pending list లో ఉన్నారా? కంగారు పడకండి. Samsung updates దశలవారీగా ఇస్తుంది. కొన్ని వారాలు wait చేయండి.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "S22 లాంటి పాత phone ఉంటే, One UI 9 రాదు. Security updates వచ్చినంత కాలం, వాడుకోవచ్చు.",
+     "show": 3
+    },
+    {
+     "say": "కొత్త phone కొనే plan ఉంటే, ఎన్ని Android updates promise చేశారో చూసి కొనండి. AI features కావాలంటే, budget M series కాదు, S series వైపు చూడండి.",
+     "show": 4,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "మీ phone కి **వచ్చిందా?**",
+   "sub": "youtube.com/@KonalaVadda",
+   "beats": [
+    {
+     "say": "మరి మీ Galaxy phone కి, One UI 9 వచ్చిందా, లేదా? మీ phone model ఏంటో, కామెంట్ లో చెప్పండి. నేను list update చేస్తాను.",
+     "mood": "happy"
+    },
+    {
+     "say": "Redmi, POCO users కోసం, HyperOS 4 full list video ఇప్పటికే ఉంది. Subscribe చేయండి, మళ్ళీ కలుద్దాం!",
+     "mood": "happy",
+     "gesture": "thumbs"
+    }
+   ]
+  }
+ ]
+}
