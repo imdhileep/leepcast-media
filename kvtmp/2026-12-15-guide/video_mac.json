@@ -1,0 +1,776 @@
+{
+ "out": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/kv-guide-2026-12-15.mp4",
+ "format": "landscape",
+ "theme": "konala",
+ "cohost": false,
+ "brand": "KONALA VADDA?",
+ "segment": "BUYING GUIDE",
+ "site": "youtube.com/@KonalaVadda",
+ "lid": {
+  "text": "?",
+  "color": "#FFC83D"
+ },
+ "lang": "te",
+ "tts": "indicf5",
+ "captions": true,
+ "music": true,
+ "voice_files": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide",
+ "thumb": {
+  "text": "STUDENT LAPTOP",
+  "text2": "₹50,000 లోపు ఏది?",
+  "tag": "BUYING GUIDE",
+  "mood": "wow",
+  "pose": "point",
+  "image": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/as15_front.png"
+ },
+ "scenes": [
+  {
+   "kind": "hero",
+   "kicker": "BUYING GUIDE · INDIA · DEC 2026",
+   "title": "₹50,000 లోపు **student laptop**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/tl_open.png",
+     "label": "Acer TravelLite",
+     "fit": "cover"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/ip3_front.png",
+     "label": "Lenovo IdeaPad Slim 3",
+     "fit": "contain"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/as15_front.png",
+     "label": "Acer Aspire 3",
+     "fit": "contain"
+    }
+   ],
+   "items": [
+    "Flipkart prices · Dec 15",
+    "5 picks + 1 trap"
+   ],
+   "beats": [
+    {
+     "say": "₹50,000 లోపు laptop కొంటున్నారా? ఈ రోజు ఈ budget లో, 2019 నాటి పాత chip ఉన్న laptops కూడా అమ్ముతున్నారు.",
+     "mood": "wow",
+     "gesture": "open"
+    },
+    {
+     "say": "ఈ video లో, ఈ రోజు Flipkart ధరలతో, ఐదు laptops. ఏది కొనాలి, ఏది అస్సలు కొనకూడదు.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "చివర్లో, నేను అయితే ఏది కొంటానో చెప్తాను. ముందు ఒక షాకింగ్ విషయం.",
+     "show": 2,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "TECHARC REPORT · VIA PTI · NOV 29, 2026",
+   "title": "Laptop ధరలు **ఎందుకు పెరిగాయి?**",
+   "items": [
+    [
+     "+13.5%",
+     "laptops · Oct 2025 → Oct 2026"
+    ],
+    [
+     "+20.1%",
+     "cheapest third of laptops"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "గత సంవత్సరంలో, India లో laptop ధరలు, 13.5 percent పెరిగాయి అని, Techarc అనే research firm report చెప్తోంది.",
+     "show": 1,
+     "mood": "wow"
+    },
+    {
+     "say": "కానీ అసలు దెబ్బ, తక్కువ ధర laptops మీద. అతి తక్కువ ధర ఉన్న laptops, 20 percent కంటే ఎక్కువ పెరిగాయి.",
+     "show": 2,
+     "mood": "oops"
+    },
+    {
+     "say": "కారణం, memory shortage. AI data centres కోసం, RAM, storage chips కి demand పెరిగింది. budget laptops లో, memory ఖర్చు పెద్ద భాగం.",
+     "mood": "think"
+    },
+    {
+     "say": "2027 లో కూడా ధరలు పెరుగుతాయి, కానీ నెమ్మదిగా, అని Techarc అంచనా. అందుకే, ఇప్పుడు ప్రతి రూపాయి జాగ్రత్తగా పెట్టాలి.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "kicker": "TODAY'S PRICES · FLIPKART · DEC 15, 2026",
+   "title": "ఈ రోజు **ధరలు**",
+   "fmt": "inr",
+   "bars": [
+    [
+     "Primebook 2 Max",
+     32990
+    ],
+    [
+     "Lenovo IdeaPad Slim 1",
+     37990
+    ],
+    [
+     "Acer Aspire 14 (R3 3200U)",
+     39990
+    ],
+    [
+     "Acer Aspire 3 (R3 7330U)",
+     43490
+    ],
+    [
+     "Acer TravelLite 14",
+     44990
+    ],
+    [
+     "Lenovo IdeaPad Slim 3 (i5)",
+     51990
+    ]
+   ],
+   "note": "Flipkart.com product pages, checked Dec 15, 2026 · ధరలు రోజూ మారుతాయి",
+   "beats": [
+    {
+     "say": "ముందు ధరలు చూద్దాం. ఇవన్నీ Flipkart product pages లో, December 15 ధరలు.",
+     "mood": "point"
+    },
+    {
+     "say": "అతి తక్కువ, Primebook 2 Max, ₹32,990. తర్వాత Lenovo IdeaPad Slim 1, ₹37,990.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "మధ్యలో, Acer Aspire 14, ₹39,990. Acer Aspire 3, ₹43,490. Acer TravelLite, ₹44,990.",
+     "show": 5,
+     "mood": "point"
+    },
+    {
+     "say": "చివరిది, Lenovo IdeaPad Slim 3, ₹51,990. ఇది budget కంటే కొంచెం పైన, దీని గురించి తర్వాత చెప్తాను.",
+     "show": 6,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "flip",
+   "kicker": "BEFORE YOU BUY",
+   "title": "Laptop కొనే ముందు **ఈ 3 traps**",
+   "items": [
+    {
+     "bad": "Ryzen 5 అని ఉంది, చాలు",
+     "good": "Chip model number, year చూడండి"
+    },
+    {
+     "bad": "15.6 inch, పెద్ద screen",
+     "good": "Resolution: 1920 x 1080 ఉందా?"
+    },
+    {
+     "bad": "8 GB చాలు, తర్వాత చూద్దాం",
+     "good": "RAM upgrade slot ఉందో చూడండి"
+    }
+   ],
+   "beats": [
+    {
+     "say": "కానీ ఆగండి. ఈ budget లో, చాలామంది మూడు traps లో పడతారు.",
+     "mood": "oops"
+    },
+    {
+     "say": "మొదటిది, chip పేరు. Ryzen 3, Ryzen 5 అని మాత్రమే చూడకండి. దాని పక్కన ఉండే number చూడండి. 3200U అంటే, 2019 chip. 5400U, 7330U అంటే, కొత్త Zen 3 chips.",
+     "show": 1,
+     "mood": "think"
+    },
+    {
+     "say": "రెండోది, screen. 15.6 inch అని ఉన్నా, resolution 1366 బై 768 అయితే, text మసకగా కనిపిస్తుంది. Full HD, అంటే 1920 బై 1080 ఉందో చూడండి.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "మూడోది, RAM. ఈ budget లో దాదాపు అన్నీ 8 GB. కనీసం, తర్వాత RAM పెంచుకునే slot ఉందో, product page లో చూడండి.",
+     "show": 3,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "01",
+   "title": "Primebook 2 Max",
+   "sub": "₹32,990 · school students only?",
+   "beats": [
+    {
+     "say": "సరే, తక్కువ ధర నుంచి మొదలుపెడదాం. మొదటిది, Primebook 2 Max.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "PRIMEBOOK 2 MAX · OFFICIAL SPECS",
+   "title": "Helio G99 · **Android** based PrimeOS",
+   "meta": "01 / 05 · Source: Primebook official store",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/pb_intro.png",
+     "label": "Primebook 2 Max",
+     "fit": "cover"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/pb_perf.png",
+     "label": "Helio G99 · 8 GB",
+     "fit": "cover"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/pb_os.png",
+     "label": "PrimeOS 3.0 (Android 15)",
+     "fit": "cover"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/pb_batt.png",
+     "label": "60.3 Wh",
+     "fit": "cover"
+    }
+   ],
+   "beats": [
+    {
+     "say": "ఇది Windows laptop కాదు. Android 15 మీద తయారైన, PrimeOS 3.0 తో వస్తుంది. లోపల, MediaTek Helio G99, phones లో వాడే chip.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "8 GB RAM, 256 GB storage, 15.6 inch Full HD IPS screen. battery, 60.3 watt hour, 12 గంటల వరకు అని company చెప్తోంది.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "Windows software కావాలంటే, PrimeX Cloud PC అనే cloud service ద్వారా మాత్రమే. అంటే laptop లో నేరుగా, Windows apps రన్ కావు.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "SAME LAPTOP · PRICE THEN vs NOW",
+   "title": "ఒక్క సంవత్సరంలో **₹13,000** ఎక్కువ",
+   "items": [
+    [
+     "₹19,990",
+     "launch · Sep 2025 (Business Standard)"
+    ],
+    [
+     "₹32,990",
+     "today · Primebook store + Flipkart"
+    ]
+   ],
+   "image": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/pb_intro.png",
+    "fit": "cover"
+   },
+   "beats": [
+    {
+     "say": "ఇప్పుడు అసలు షాక్. ఇదే Primebook 2 Max, September 2025 లో launch అయినప్పుడు ధర, ₹19,990.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "ఈ రోజు Primebook official store లో, Flipkart లో, ₹32,990. అంటే, ₹13,000 ఎక్కువ.",
+     "show": 2,
+     "mood": "wow"
+    },
+    {
+     "say": "నా verdict simple. ₹33,000 పెట్టేటప్పుడు, ఇంకో ₹5,000 పెడితే, Ryzen 5 Windows laptop వస్తుంది. ఈ ధరకి, Primebook వద్దు.",
+     "mood": "oops",
+     "bubble": "ఈ ధరకి: VADDA"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "02",
+   "title": "Lenovo IdeaPad Slim 1",
+   "sub": "₹37,990 · Ryzen 5, tight budget",
+   "beats": [
+    {
+     "say": "రెండో pick, ఈ list లో అతి తక్కువ ధర Windows laptop. Lenovo IdeaPad Slim 1.",
+     "mood": "wow"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "IDEAPAD 1 15ALC7 (82R4) · LENOVO PSREF",
+   "title": "Ryzen 5 5500U · **6 cores, 12 threads**",
+   "meta": "02 / 05 · Source: Lenovo PSREF + Flipkart listing",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/ip1_front.png",
+     "label": "Cloud Grey",
+     "fit": "contain"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/ip1_side.png",
+     "label": "Ports",
+     "fit": "contain"
+    }
+   ],
+   "beats": [
+    {
+     "say": "Flipkart లో దీని model number, 82R4. Lenovo official spec sheet లో, దీని పేరు IdeaPad 1.",
+     "mood": "point"
+    },
+    {
+     "say": "లోపల, AMD Ryzen 5 5500U. ఆరు cores, పన్నెండు threads, 4 గిగాహెర్ట్జ్ వరకు. ఈ ధరకి, ఈ list లో అత్యంత శక్తివంతమైన chip ఇదే.",
+     "show": 1,
+     "mood": "wow"
+    },
+    {
+     "say": "8 GB RAM, 512 GB SSD. Lenovo spec sheet ప్రకారం, 8 GB board మీద soldered, ఇంకో slot ఉంది, 16 GB వరకు పెంచుకోవచ్చు.",
+     "show": 2,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "flip",
+   "kicker": "HONEST CATCH · IDEAPAD SLIM 1",
+   "title": "₹37,990 కి **ఒక్క compromise**",
+   "items": [
+    {
+     "bad": "15.6 inch, పెద్ద screen",
+     "good": "HD 1366 x 768 మాత్రమే"
+    },
+    {
+     "bad": "Ryzen 5, gaming కూడా",
+     "good": "Integrated graphics: light work మాత్రమే"
+    }
+   ],
+   "beats": [
+    {
+     "say": "కానీ ఇక్కడ ఒక పెద్ద compromise ఉంది. ఈ variant screen, HD, 1366 బై 768.",
+     "show": 1,
+     "mood": "oops"
+    },
+    {
+     "say": "PDFs, code రోజూ గంటల తరబడి చదివే students కి, ఇది కళ్ళకు ఇబ్బంది. Ryzen 5 ఉన్నా, graphics integrated, heavy gaming కోసం కాదు.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "ఎవరికి అంటే, budget ₹38,000 దగ్గరే fix, ఇంట్లో monitor connect చేసి వాడతారు. అలాంటి వాళ్ళకి, ఇది value pick.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "!!",
+   "title": "Trap: Acer Aspire 14",
+   "sub": "₹39,990 · 2019 chip",
+   "beats": [
+    {
+     "say": "ఇప్పుడు, hook లో చెప్పిన trap. Acer Aspire 14.",
+     "mood": "oops"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "ACER ASPIRE 14 (AS14-39) · RYZEN 3 3200U",
+   "title": "**2 cores** · 2019 లో వచ్చిన chip",
+   "meta": "Source: Flipkart listing + Notebookcheck (AMD Ryzen 3 3200U)",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/as14_front.jpg",
+     "label": "Aspire 14 · AS14-39",
+     "fit": "cover"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/as14_life.jpg",
+     "label": "Acer official image",
+     "fit": "cover"
+    }
+   ],
+   "beats": [
+    {
+     "say": "Flipkart లో, Ryzen 3 3200U variant, ₹39,990. 8 GB RAM, 256 GB SSD.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "ఈ 3200U chip, January 2019 లో announce అయింది. కేవలం రెండు cores, నాలుగు threads.",
+     "mood": "wow"
+    },
+    {
+     "say": "ఇదే series లో, Ryzen 5 3500U variant కూడా, 2019 chip. Acer official store లోనే, MRP ₹89,999, special price ₹44,999 అని చూపిస్తుంది.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "50 percent off చూసి deal అనుకోకండి. ₹2,000 తక్కువ పెడితే, 6 core Ryzen 5 వచ్చేటప్పుడు, ఇది వద్దు.",
+     "mood": "oops",
+     "bubble": "2019 chip: VADDA"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "03",
+   "title": "Acer Aspire 3 (AS15-42)",
+   "sub": "₹43,490 · big Full HD IPS screen",
+   "beats": [
+    {
+     "say": "మూడో pick, పెద్ద screen కావాలనుకునే వాళ్ళ కోసం. Acer Aspire 3.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "ACER ASPIRE 3 · AS15-42 · FLIPKART LISTING",
+   "title": "Ryzen 3 7330U · **15.6\" Full HD IPS**",
+   "meta": "03 / 05 · Source: Flipkart listing + Notebookcheck (Ryzen 3 7330U)",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/as15_front.png",
+     "label": "Pure Silver",
+     "fit": "contain"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/as15_angle.png",
+     "label": "15.6\" Full HD IPS",
+     "fit": "contain"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/as15_side.jpg",
+     "label": "Ports",
+     "fit": "cover"
+    }
+   ],
+   "beats": [
+    {
+     "say": "లోపల, Ryzen 3 7330U. 2023 లో వచ్చిన, Zen 3 chip. నాలుగు cores, ఎనిమిది threads, 4.3 గిగాహెర్ట్జ్ వరకు.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "Screen, 15.6 inch Full HD, IPS panel. Slim 1 తో పోలిస్తే, text చాలా clear గా ఉంటుంది.",
+     "show": 2,
+     "mood": "happy"
+    },
+    {
+     "say": "కానీ ఈ variant లో, storage 256 GB మాత్రమే. బరువు, 1.79 kg. రోజూ college కి మోసుకెళ్ళాలంటే, కొంచెం బరువే.",
+     "show": 3,
+     "mood": "think"
+    },
+    {
+     "say": "ఆసక్తికరమైన విషయం, Acer official store లో ఇదే model, 512 GB తో ₹55,999, out of stock. Flipkart లోనే తక్కువ.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "04",
+   "title": "Acer TravelLite 14",
+   "sub": "₹44,990 · light, 512 GB",
+   "beats": [
+    {
+     "say": "నాలుగో pick, ఈ list లో నాకు బాగా నచ్చింది. Acer TravelLite 14.",
+     "mood": "wow"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "ACER TRAVELLITE 14 · TL04-41M · FLIPKART LISTING",
+   "title": "**1.34 kg** · 14\" Full HD · 512 GB",
+   "meta": "04 / 05 · Source: Flipkart listing + Acer India (TravelLite series)",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/tl_open.png",
+     "label": "TravelLite series",
+     "fit": "cover"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/tl_front.png",
+     "label": "14\" Full HD",
+     "fit": "cover"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/tl_top.jpg",
+     "label": "Acer official image",
+     "fit": "cover"
+    }
+   ],
+   "beats": [
+    {
+     "say": "లోపల Ryzen 3 5400U. ఇది కూడా Zen 3, నాలుగు cores, ఎనిమిది threads, 4 గిగాహెర్ట్జ్ వరకు.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "8 GB RAM, కానీ 512 GB SSD. 14 inch Full HD screen.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "అసలు highlight, బరువు. కేవలం 1.34 kg. battery, 8.5 గంటల వరకు అని listing చెప్తోంది. రోజంతా college bag లో, ఇది సులభం.",
+     "show": 3,
+     "mood": "happy"
+    },
+    {
+     "say": "ఇవి official images, TravelLite series వి. Flipkart లో ఈ variant colour, Black.",
+     "mood": "talk"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "THE ₹1,500 QUESTION",
+   "title": "₹1,500 ఎక్కువ **పెట్టాలా?**",
+   "left": {
+    "title": "Aspire 3 · ₹43,490",
+    "items": [
+     "Ryzen 3 7330U (Zen 3)",
+     "15.6\" Full HD IPS",
+     "256 GB SSD",
+     "1.79 kg"
+    ],
+    "mark": "check"
+   },
+   "right": {
+    "title": "TravelLite 14 · ₹44,990",
+    "items": [
+     "Ryzen 3 5400U (Zen 3)",
+     "14\" Full HD",
+     "512 GB SSD",
+     "1.34 kg"
+    ],
+    "mark": "check"
+   },
+   "note": "రెండూ 4 cores / 8 threads · 8 GB RAM",
+   "beats": [
+    {
+     "say": "ఇప్పుడు అసలు ప్రశ్న. Aspire 3, TravelLite, రెండిట్లో దాదాపు ఒకే performance. తేడా, ₹1,500.",
+     "mood": "think"
+    },
+    {
+     "say": "Aspire 3 లో, పెద్ద IPS screen. కానీ 256 GB storage, బరువు ఎక్కువ.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "TravelLite లో, రెట్టింపు storage, అరకిలో దాకా తక్కువ బరువు.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "నా లెక్క. ఇంట్లోనే వాడితే, Aspire 3. రోజూ మోసుకెళ్ళే student అయితే, ₹1,500 extra పెట్టి TravelLite.",
+     "show": 3,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "05",
+   "title": "Lenovo IdeaPad Slim 3 (i5)",
+   "sub": "₹51,990 · stretch pick, 16 GB",
+   "beats": [
+    {
+     "say": "ఐదో pick, budget కొంచెం పెంచగలిగితే. Lenovo IdeaPad Slim 3.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "IDEAPAD 3 15IAU7 · LENOVO PSREF",
+   "title": "Core i5-1235U · **16 GB RAM**",
+   "meta": "05 / 05 · Source: Lenovo PSREF + Flipkart listing",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/ip3_front.png",
+     "label": "Arctic Grey",
+     "fit": "contain"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/ip3_angle.png",
+     "label": "15.6\" Full HD",
+     "fit": "contain"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/ip3_side.png",
+     "label": "USB-C · HDMI",
+     "fit": "contain"
+    }
+   ],
+   "beats": [
+    {
+     "say": "లోపల, Intel Core i5 1235U. పది cores, పన్నెండు threads, 4.4 గిగాహెర్ట్జ్ వరకు. Iris Xe graphics.",
+     "show": 1,
+     "mood": "wow"
+    },
+    {
+     "say": "ఈ list లో, 16 GB RAM ఉన్నది ఇదొక్కటే. 512 GB SSD, 15.6 inch Full HD screen. బరువు, 1.63 kg నుంచి.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "Lenovo spec sheet ప్రకారం, ఈ model లో maximum RAM 16 GB. అంటే ఇదే final, తర్వాత పెంచలేరు. కానీ 16 GB, నాలుగు సంవత్సరాల college కి సరిపోతుంది.",
+     "show": 3,
+     "mood": "think"
+    },
+    {
+     "say": "Flipkart లో ధర, ₹51,990. bank offers తో, ₹49,390 దాకా చూపిస్తుంది, కానీ అది మీ card మీద ఆధారపడుతుంది.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "WHO SHOULD BUY WHAT",
+   "title": "మీకు **ఏది?**",
+   "items": [
+    "₹38,000 fixed budget, monitor ఉంది → **IdeaPad Slim 1**",
+    "ఇంట్లో, పెద్ద screen కావాలి → **Acer Aspire 3**",
+    "రోజూ college కి మోసుకెళ్తారు → **Acer TravelLite 14**",
+    "Coding, 4 years, 16 GB → **IdeaPad Slim 3** (₹51,990)",
+    "Windows apps అవసరం లేని school kid → Primebook, కానీ ఈ ధరకి కాదు"
+   ],
+   "beats": [
+    {
+     "say": "సరే, ఇప్పుడు మీకు ఏది సరిపోతుందో, ఒక్క line లో.",
+     "mood": "talk"
+    },
+    {
+     "say": "Budget ₹38,000 దగ్గరే fix, ఇంట్లో monitor ఉంది అంటే, IdeaPad Slim 1.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "ఇంట్లోనే వాడతారు, పెద్ద clear screen కావాలంటే, Acer Aspire 3.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "రోజూ college కి మోసుకెళ్ళే student అంటే, Acer TravelLite 14.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "Engineering, coding, నాలుగు సంవత్సరాలు వాడాలి, budget పెంచగలరు అంటే, IdeaPad Slim 3. Primebook, ఈ ధరలో వద్దు.",
+     "show": 5,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "ORDER CHECKLIST",
+   "title": "Order చేసే ముందు **3 checks**",
+   "items": [
+    "Exact chip number: 3200U / 3500U అయితే వద్దు",
+    "Screen: 1920 x 1080 ఉందా?",
+    "Seller, warranty, Flipkart + Amazon రెండూ"
+   ],
+   "beats": [
+    {
+     "say": "Order చేసే ముందు, మూడు checks.",
+     "mood": "talk",
+     "cam": "wide"
+    },
+    {
+     "say": "మొదటిది, chip number. ఒకే పేరుతో, ఒకే series లో, పాత chips కూడా అమ్ముతున్నారు. 3200U, 3500U కనిపిస్తే, వద్దు.",
+     "show": 1,
+     "mood": "oops",
+     "cam": "wide"
+    },
+    {
+     "say": "రెండోది, screen resolution. product page లో, 1920 బై 1080 అని ఉందో చూడండి.",
+     "show": 2,
+     "mood": "point",
+     "cam": "wide"
+    },
+    {
+     "say": "మూడోది, seller, warranty, ధర. ఇవి December 15 ధరలు. రోజూ మారుతాయి, Flipkart, Amazon రెండూ చూసి కొనండి.",
+     "show": 3,
+     "mood": "think",
+     "cam": "wide"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "KONALA? VADDA? · MY PICK · DEC 2026",
+   "title": "నేను అయితే: **Acer TravelLite 14**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/tl_open.png",
+     "label": "₹44,990 · Flipkart, Dec 15",
+     "fit": "cover"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-15-guide/use/tl_top.jpg",
+     "label": "1.34 kg · 512 GB",
+     "fit": "cover"
+    }
+   ],
+   "items": [
+    "Ryzen 3 5400U",
+    "14\" Full HD · 512 GB",
+    "1.34 kg"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు నా verdict. కొనాలా, వద్దా?",
+     "mood": "wow",
+     "gesture": "point"
+    },
+    {
+     "say": "₹50,000 లోపు, నేను అయితే, Acer TravelLite 14 కొంటాను. ₹44,990 కి, Zen 3 chip, 512 GB SSD, కేవలం 1.34 kg. college student కి, రోజూ మోసుకెళ్ళడానికి ఇదే సరైనది.",
+     "show": 1,
+     "mood": "happy",
+     "gesture": "thumbs"
+    },
+    {
+     "say": "₹7,000 extra పెట్టగలిగితే, 16 GB తో IdeaPad Slim 3. 2019 chip ఉన్న Aspire 14, ఈ ధరలో Primebook, రెండూ వద్దు.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "ఇది hands on review కాదు. official specs, ఈ రోజు ధరల మీద, నా లెక్క.",
+     "mood": "talk"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "మీ budget ఎంత? **Comment చేయండి**",
+   "sub": "youtube.com/@KonalaVadda",
+   "beats": [
+    {
+     "say": "అయితే, మీ laptop budget ఎంత? ఏ course చదువుతున్నారు? comment లో చెప్పండి. next guide లో, కొన్ని comments కి reply ఇస్తాను.",
+     "mood": "happy"
+    },
+    {
+     "say": "Links, sources అన్నీ description లో ఉన్నాయి. ధరలు మారుతాయి, కొనే ముందు check చేయండి.",
+     "mood": "point"
+    },
+    {
+     "say": "₹20,000 లోపు best tablets video కూడా చూడండి. ఇలాంటి buying guides అన్నీ, Budget Buying Guides playlist లో ఉంటాయి.",
+     "mood": "point"
+    },
+    {
+     "say": "ఇలాంటి clear verdicts కోసం, Konala Vadda channel ని subscribe చేయండి.",
+     "mood": "happy"
+    }
+   ]
+  }
+ ]
+}
