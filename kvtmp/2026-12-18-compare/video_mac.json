@@ -352,12 +352,12 @@
    "meta": "Source: oneplus.in Nord CE6 specs, vivo.com/in T5 Pro parameters",
    "beats": [
     {
-     "say": "Design చూద్దాం. బరువు దాదాపు same. Nord CE6, 215 grams. T5 Pro, 213 grams.",
+     "say": "ఇప్పుడు design చూద్దాం. బరువు దాదాపు same. OnePlus Nord CE6, 215 grams. vivo T5 Pro, 213 grams.",
      "show": 1,
      "mood": "talk"
     },
     {
-     "say": "Thickness లో vivo కొంచెం slim, 8.25 millimetre. Nord CE6, 8.5 millimetre.",
+     "say": "Thickness లో, vivo కొంచెం slim, 8.25 millimetre. Nord CE6 thickness, 8.5 millimetre.",
      "show": 2,
      "mood": "point"
     },
@@ -800,7 +800,7 @@
      "gesture": "thumbs"
     },
     {
-     "say": "కారణం simple. Same 8GB, 128GB కి, నాలుగు వేలు తక్కువ. 8,000 mAh battery కూడా, మామూలు వాడకానికి చాలా ఎక్కువే.",
+     "say": "కారణం చాలా simple. అదే 8GB, 128GB variant కి, నాలుగు వేలు తక్కువ. 8,000 mAh battery కూడా, మామూలు వాడకానికి చాలా ఎక్కువే.",
      "show": 2,
      "mood": "point"
     },
