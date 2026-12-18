@@ -772,9 +772,9 @@
    "title": "నేను అయితే: **Nord CE6**",
    "images": [
     {
-     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_kv.jpg",
-     "fit": "cover",
-     "label": "OnePlus Nord CE6"
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_blue.png",
+     "fit": "contain",
+     "label": "vivo T5 Pro · Glacier Blue"
     },
     {
      "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_blue.png",
@@ -782,9 +782,9 @@
      "label": "Nord CE6 · Fresh Blue"
     },
     {
-     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_blue.png",
-     "fit": "contain",
-     "label": "vivo T5 Pro · Glacier Blue"
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_kv.jpg",
+     "fit": "cover",
+     "label": "OnePlus Nord CE6"
     }
    ],
    "items": [
