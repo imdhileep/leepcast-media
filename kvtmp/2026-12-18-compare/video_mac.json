@@ -37,8 +37,8 @@
      "label": "OnePlus Nord CE6"
     },
     {
-     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_kv.jpg",
-     "fit": "cover",
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_cam.jpg",
+     "fit": "contain",
      "label": "vivo T5 Pro"
     },
     {
@@ -204,6 +204,11 @@
      "mood": "talk"
     },
     {
+     "say": "ఇంకో మంచి విషయం. ఈ రెండు phones box లోనూ, charger ఇస్తున్నారు. Separate గా కొనాల్సిన అవసరం లేదు.",
+     "show": 2,
+     "mood": "happy"
+    },
+    {
      "say": "Battery health విషయంలో, OnePlus ఆరు సంవత్సరాలు, vivo ఐదు సంవత్సరాలు అంటున్నాయి. ఇవి company lab claims మాత్రమే, గుర్తుపెట్టుకోండి.",
      "show": 3,
      "mood": "think"
@@ -241,6 +246,12 @@
      "say": "Numbers చూస్తే, vivo లో వెయ్యి ఇరవై mAh ఎక్కువ. అంటే, సుమారు పదమూడు శాతం పెద్ద battery.",
      "show": 1,
      "mood": "point"
+    },
+    {
+     "say": "Company claims చూస్తే, OnePlus, రెండున్నర రోజులకు పైగా battery అంటోంది. vivo, 37 గంటల YouTube video playback అంటోంది.",
+     "show": 1,
+     "mood": "talk",
+     "caption": "Claims: Nord **2.5+ days** · T5 Pro **37 hrs** YouTube"
     },
     {
      "say": "Charging కూడా, 90 watts vs 80 watts. రోజంతా phone వాడే heavy users కి, ఇది చిన్న తేడా కాదు. Battery round, vivo T5 Pro దే.",
@@ -286,18 +297,6 @@
     "mark": "check"
    },
    "note": "Source: oneplus.in specs, vivo.com/in parameters · nits = company figures, measured differently",
-   "images": [
-    {
-     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_144hz.jpg",
-     "fit": "cover",
-     "label": "T5 Pro · 144Hz"
-    },
-    {
-     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_screen.jpg",
-     "fit": "cover",
-     "label": "Nord CE6 · 1.5K AMOLED"
-    }
-   ],
    "beats": [
     {
      "say": "Screen size దాదాపు same. Nord CE6, 6.78 inches. T5 Pro, 6.83 inches. రెండూ 1.5K AMOLED, 144Hz.",
@@ -366,6 +365,10 @@
      "say": "కానీ water, dust protection లో, OnePlus ముందుంది. IP66, 68, 69, ఇంకా 69K. vivo లో, IP68, IP69.",
      "show": 2,
      "mood": "wow"
+    },
+    {
+     "say": "ఒక hidden plus. రెండిట్లోనూ, IR blaster ఉంది. మీ TV, AC remote లా కూడా, phone ని వాడొచ్చు.",
+     "mood": "cool"
     },
     {
      "say": "Colours చూస్తే, Nord CE6 కి Fresh Blue, Pitch Black, Lunar Pearl. T5 Pro కి, Glacier Blue, Cosmic Black.",
@@ -626,6 +629,11 @@
      "mood": "point"
     },
     {
+     "say": "AI విషయంలో, రెండిట్లోనూ Google Gemini ఉంది. Camera చూపించి, Gemini ని ప్రశ్నలు అడగొచ్చు.",
+     "show": 2,
+     "mood": "talk"
+    },
+    {
      "say": "OnePlus, ఈ phone కి ఎన్ని OS updates అనేది, official page లో చెప్పలేదు. అందుకే, ఈ round, ఇంకా clear గా చెప్పలేం.",
      "show": 3,
      "mood": "think"
@@ -774,9 +782,9 @@
      "label": "Nord CE6 · Fresh Blue"
     },
     {
-     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_kv.jpg",
-     "fit": "cover",
-     "label": "vivo T5 Pro"
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_blue.png",
+     "fit": "contain",
+     "label": "vivo T5 Pro · Glacier Blue"
     }
    ],
    "items": [
