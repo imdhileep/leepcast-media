@@ -1,0 +1,834 @@
+{
+ "out": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/kv-compare-2026-12-18.mp4",
+ "format": "landscape",
+ "theme": "konala",
+ "cohost": false,
+ "brand": "KONALA VADDA?",
+ "segment": "SPEC BATTLE",
+ "site": "youtube.com/@KonalaVadda",
+ "lid": {
+  "text": "?",
+  "color": "#FFC83D"
+ },
+ "lang": "te",
+ "captions": true,
+ "music": true,
+ "tts": "indicf5",
+ "voice_files": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare",
+ "thumb": {
+  "text": "NORD CE6 vs T5 PRO",
+  "text2": "ఏది కొనాలి?",
+  "tag": "SPEC BATTLE",
+  "mood": "wow",
+  "pose": "point",
+  "image": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_blue.png",
+  "image2": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_blue.png",
+  "vs": true
+ },
+ "scenes": [
+  {
+   "kind": "hero",
+   "kicker": "SPEC BATTLE · INDIA · DEC 2026",
+   "title": "Nord CE6 vs vivo T5 Pro: **ఏది కొనాలి?**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_kv.jpg",
+     "fit": "cover",
+     "label": "OnePlus Nord CE6"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_kv.jpg",
+     "fit": "cover",
+     "label": "vivo T5 Pro"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_back_blue.png",
+     "fit": "contain",
+     "label": "Nord CE6 · Fresh Blue"
+    }
+   ],
+   "items": [
+    "రెండూ Snapdragon 7s Gen 4",
+    "8,000 vs 9,020 mAh",
+    "చివర్లో నా pick"
+   ],
+   "beats": [
+    {
+     "say": "Battery monster phone కావాలా? అయితే, అందరూ confuse అయ్యే రెండు phones ఇవే.",
+     "mood": "wow",
+     "gesture": "open"
+    },
+    {
+     "say": "OnePlus Nord CE6, ఇంకా vivo T5 Pro. రెండిట్లోనూ, ఒకే chip ఉంది. Snapdragon 7s Gen 4.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "మరి తేడా ఎక్కడుంది? మీకు ఏది సరిపోతుంది? చివర్లో, నేను అయితే ఏది కొంటానో, clear గా చెప్తాను. చివరి వరకు చూడండి.",
+     "show": 3,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "LAUNCH PRICE vs TODAY · 8GB + 128GB",
+   "title": "₹30,000 phones **కాదు ఇక!**",
+   "items": [
+    [
+     "₹29,999 → ₹37,999",
+     "Nord CE6 · launch (May 2026) vs oneplus.in today"
+    ],
+    [
+     "₹29,999 → ₹41,999",
+     "vivo T5 Pro · launch (Apr 2026) vs vivo store today"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "ముందు ఒక షాక్ విషయం. ఈ రెండు phones launch అయినప్పుడు, base model ధర, రెండిట్లోనూ ₹29,999.",
+     "mood": "wow"
+    },
+    {
+     "say": "ఈ రోజు OnePlus official site లో, Nord CE6, 8GB, 128GB ధర, ₹37,999.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "vivo official store లో, T5 Pro అదే 8GB, 128GB, ₹41,999. అంటే, launch కంటే పన్నెండు వేలు ఎక్కువ.",
+     "show": 2,
+     "mood": "oops"
+    },
+    {
+     "say": "ఎందుకు ఇలా? Memory chips ధరలు పెరగటం వల్ల, ఈ ఏడాది చాలా phones ధరలు పెరిగాయని, reports చెప్తున్నాయి. Companies మాత్రం, official గా reason చెప్పలేదు.",
+     "mood": "think",
+     "caption": "Reason: memory costs (**reports**) · official గా చెప్పలేదు"
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "kicker": "TODAY'S PRICES · DEC 18, 2026",
+   "title": "అన్ని **variants** ధరలు",
+   "bars": [
+    [
+     "Nord CE6 · 8+128 · oneplus.in",
+     37999
+    ],
+    [
+     "Nord CE6 · 8+256 · oneplus.in",
+     41999
+    ],
+    [
+     "T5 Pro · 6+128 · Flipkart",
+     36999
+    ],
+    [
+     "T5 Pro · 8+128 · vivo store",
+     41999
+    ],
+    [
+     "T5 Pro · 8+256 · Flipkart",
+     46999
+    ]
+   ],
+   "note": "Source: oneplus.in, shop.vivo.com/in, Flipkart (checked Dec 18, 2026) · bank offers కాకుండా · ధరలు మారుతాయి",
+   "fmt": "inr",
+   "beats": [
+    {
+     "say": "అన్ని variants ధరలు ఇవి. Nord CE6 లో, 8GB RAM మాత్రమే. 128GB, ₹37,999. 256GB, ₹41,999.",
+     "mood": "point"
+    },
+    {
+     "say": "T5 Pro లో, 6GB variant కూడా ఉంది. Flipkart లో ₹36,999. 8GB, 256GB అయితే, ₹46,999.",
+     "mood": "point"
+    },
+    {
+     "say": "అంటే, same 8GB, 128GB కి, Nord CE6 నాలుగు వేలు తక్కువ. ఈ point గుర్తుపెట్టుకోండి, చివర్లో పనికొస్తుంది.",
+     "mood": "think",
+     "caption": "Same 8+128: Nord CE6 **₹4,000** తక్కువ"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "01",
+   "title": "Battery: **అసలు fight**",
+   "sub": "8,000 vs 9,020 mAh",
+   "beats": [
+    {
+     "say": "ఈ phones కొనేది battery కోసమే కదా. అందుకే, మొదటి round battery.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "BATTERY + CHARGING · OFFICIAL SPECS",
+   "title": "Battery **పక్కపక్కనే**",
+   "left": {
+    "title": "Nord CE6",
+    "items": [
+     "8,000 mAh",
+     "80W SUPERVOOC",
+     "27W reverse (wired) · bypass",
+     "80% health after 6 yrs (claim)"
+    ],
+    "mark": "check"
+   },
+   "right": {
+    "title": "vivo T5 Pro",
+    "items": [
+     "9,020 mAh · silicon anode",
+     "90W FlashCharge",
+     "Wired reverse · bypass",
+     "5-year battery health (claim)"
+    ],
+    "mark": "check"
+   },
+   "note": "Source: oneplus.in Nord CE6 specs, vivo.com/in T5 Pro · battery health = company lab claims",
+   "beats": [
+    {
+     "say": "Nord CE6 లో, 8,000 mAh battery. 80 watts SUPERVOOC charging.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "vivo T5 Pro లో, ఇంకా పెద్దది. 9,020 mAh battery, 90 watts charging. అయినా, phone thickness 8.25 millimetre మాత్రమే.",
+     "show": 2,
+     "mood": "wow"
+    },
+    {
+     "say": "రెండిట్లోనూ, reverse charging, bypass charging ఉన్నాయి. మీ earbuds ని, phone తోనే charge చేయొచ్చు.",
+     "show": 2,
+     "mood": "talk"
+    },
+    {
+     "say": "Battery health విషయంలో, OnePlus ఆరు సంవత్సరాలు, vivo ఐదు సంవత్సరాలు అంటున్నాయి. ఇవి company lab claims మాత్రమే, గుర్తుపెట్టుకోండి.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "ROUND 1 RESULT",
+   "title": "Battery round: **vivo T5 Pro**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_9020.jpg",
+     "fit": "cover",
+     "label": "T5 Pro · 9,020 mAh"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_90w.jpg",
+     "fit": "cover",
+     "label": "90W FlashCharge"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_8000.jpg",
+     "fit": "cover",
+     "label": "Nord CE6 · 8,000 mAh"
+    }
+   ],
+   "items": [
+    "+1,020 mAh · సుమారు 13% ఎక్కువ",
+    "Charging: 90W vs 80W"
+   ],
+   "meta": "CONFIRMED · Images: vivo, OnePlus official websites",
+   "beats": [
+    {
+     "say": "Numbers చూస్తే, vivo లో వెయ్యి ఇరవై mAh ఎక్కువ. అంటే, సుమారు పదమూడు శాతం పెద్ద battery.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "Charging కూడా, 90 watts vs 80 watts. రోజంతా phone వాడే heavy users కి, ఇది చిన్న తేడా కాదు. Battery round, vivo T5 Pro దే.",
+     "show": 2,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "02",
+   "title": "Display + **Design**",
+   "sub": "చేతిలో, ఎండలో ఏది బెటర్?",
+   "beats": [
+    {
+     "say": "రెండో round, display, design. రోజంతా చూసేది, పట్టుకునేది ఇదే కదా.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "DISPLAY · OFFICIAL SPECS",
+   "title": "రెండూ **1.5K, 144Hz**",
+   "left": {
+    "title": "Nord CE6",
+    "items": [
+     "6.78-inch AMOLED",
+     "Peak 3,600 nits · HBM 1,800",
+     "Touch Reflex chip · 3,200Hz",
+     "3,840Hz PWM eye care"
+    ],
+    "mark": "check"
+   },
+   "right": {
+    "title": "vivo T5 Pro",
+    "items": [
+     "6.83-inch AMOLED",
+     "Local peak 5,000 nits · HBM 2,000",
+     "449 PPI · P3 colour",
+     "Eyecare display"
+    ],
+    "mark": "check"
+   },
+   "note": "Source: oneplus.in specs, vivo.com/in parameters · nits = company figures, measured differently",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_144hz.jpg",
+     "fit": "cover",
+     "label": "T5 Pro · 144Hz"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_screen.jpg",
+     "fit": "cover",
+     "label": "Nord CE6 · 1.5K AMOLED"
+    }
+   ],
+   "beats": [
+    {
+     "say": "Screen size దాదాపు same. Nord CE6, 6.78 inches. T5 Pro, 6.83 inches. రెండూ 1.5K AMOLED, 144Hz.",
+     "mood": "talk"
+    },
+    {
+     "say": "Nord CE6 లో, ఒక special Touch Reflex chip ఉంది. Gaming లో touch fast గా పనిచేస్తుంది. రాత్రి కళ్ళకు, 3,840 Hz PWM dimming.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "T5 Pro లో brightness ఎక్కువ. 5,000 nits local peak, 2,000 nits full screen. ఎండలో outdoor లో, paper మీద vivo కి advantage.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "కానీ ఒక విషయం. ఈ nits numbers, ప్రతి company వేరేగా measure చేస్తుంది. కాబట్టి, దీని మీదే decide చేయకండి.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "DESIGN + DURABILITY · CONFIRMED",
+   "title": "Water protection లో **OnePlus**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_water.jpg",
+     "fit": "cover",
+     "label": "Nord CE6 · IP69K"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_back_black.png",
+     "fit": "contain",
+     "label": "Nord CE6 · Pitch Black"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_blue.png",
+     "fit": "contain",
+     "label": "T5 Pro · Glacier Blue"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_black.png",
+     "fit": "contain",
+     "label": "T5 Pro · Cosmic Black"
+    }
+   ],
+   "items": [
+    "Nord CE6: 8.5mm · 215g · IP66/68/69/69K",
+    "T5 Pro: 8.25mm · 213g · IP68/69"
+   ],
+   "meta": "Source: oneplus.in Nord CE6 specs, vivo.com/in T5 Pro parameters",
+   "beats": [
+    {
+     "say": "Design చూద్దాం. బరువు దాదాపు same. Nord CE6, 215 grams. T5 Pro, 213 grams.",
+     "show": 1,
+     "mood": "talk"
+    },
+    {
+     "say": "Thickness లో vivo కొంచెం slim, 8.25 millimetre. Nord CE6, 8.5 millimetre.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "కానీ water, dust protection లో, OnePlus ముందుంది. IP66, 68, 69, ఇంకా 69K. vivo లో, IP68, IP69.",
+     "show": 2,
+     "mood": "wow"
+    },
+    {
+     "say": "Colours చూస్తే, Nord CE6 కి Fresh Blue, Pitch Black, Lunar Pearl. T5 Pro కి, Glacier Blue, Cosmic Black.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "03",
+   "title": "Gaming + **Performance**",
+   "sub": "ఒకే chip, తేడా ఎక్కడ?",
+   "beats": [
+    {
+     "say": "మూడో round, gaming, performance. Chip ఒకటే అయినా, ఇక్కడ కూడా తేడాలున్నాయి.",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "PERFORMANCE · OFFICIAL",
+   "title": "Snapdragon 7s Gen 4 **x 2**",
+   "left": {
+    "title": "Nord CE6",
+    "items": [
+     "Snapdragon 7s Gen 4 · 4nm",
+     "8GB RAM · UFS 3.1",
+     "Up to 144 FPS (select games, claim)",
+     "6-hour steady BGMI (claim)"
+    ],
+    "mark": "check"
+   },
+   "right": {
+    "title": "vivo T5 Pro",
+    "items": [
+     "Snapdragon 7s Gen 4 · 4nm",
+     "6 / 8 / 12GB · UFS 3.1",
+     "BGMI at 90 FPS (claim)",
+     "7,000mm² vapour chamber"
+    ],
+    "mark": "check"
+   },
+   "note": "Source: oneplus.in, vivo.com/in · FPS / gaming figures = company claims",
+   "beats": [
+    {
+     "say": "ఇక్కడ simple. రెండిట్లోనూ same chip, Snapdragon 7s Gen 4. Storage కూడా రెండిట్లో UFS 3.1.",
+     "mood": "talk"
+    },
+    {
+     "say": "OnePlus, popular games లో 144 FPS వరకు అంటోంది. BGMI ఆరు గంటలు steady గా ఆడొచ్చని కూడా చెప్తోంది.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "vivo, BGMI 90 FPS అని చెప్తోంది. పెద్ద vapour chamber తో, cooling మీద focus చేసింది.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "RAM లో మాత్రం vivo కి option ఉంది, 12GB variant. Nord CE6 లో 8GB మాత్రమే. Heavy multitasking చేసేవాళ్ళు, ఇది గుర్తుపెట్టుకోండి.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "ROUND 3 RESULT · ON PAPER",
+   "title": "Gaming round: **Nord CE6**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_chip.jpg",
+     "fit": "cover",
+     "label": "Nord CE6 · chip + Touch Reflex"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_cooling.jpg",
+     "fit": "cover",
+     "label": "Nord CE6 · cooling"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_chip.jpg",
+     "fit": "cover",
+     "label": "T5 Pro · 7s Gen 4"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_cooling.jpg",
+     "fit": "cover",
+     "label": "T5 Pro · vapour chamber"
+    }
+   ],
+   "items": [
+    "144 FPS claim + touch chip: Nord CE6",
+    "12GB RAM option: T5 Pro"
+   ],
+   "meta": "Images: OnePlus, vivo official websites · FPS = company claims",
+   "beats": [
+    {
+     "say": "Paper మీద gaming round, Nord CE6 కి ఇస్తాను. 144 FPS support, touch chip, ఈ రెండూ gamers కి plus.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "కానీ మీరు ఒకేసారి చాలా apps వాడితే, 12GB T5 Pro ని కూడా consider చేయండి.",
+     "show": 2,
+     "mood": "talk"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "04",
+   "title": "Camera: **honest** మాట",
+   "sub": "50MP + 2MP · రెండిట్లో",
+   "beats": [
+    {
+     "say": "నాలుగో round, camera. ఇక్కడ ఒక honest మాట చెప్పాలి.",
+     "mood": "oops"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "CAMERAS · OFFICIAL SPECS",
+   "title": "Ultra wide **ఇద్దరికీ లేదు**",
+   "left": {
+    "title": "Nord CE6",
+    "items": [
+     "50MP OmniVision · f/1.8 · OIS",
+     "2MP assist camera",
+     "32MP selfie · autofocus",
+     "4K 30fps · front + back"
+    ],
+    "mark": "check"
+   },
+   "right": {
+    "title": "vivo T5 Pro",
+    "items": [
+     "50MP Sony IMX882 · f/1.79 · OIS",
+     "2MP bokeh camera",
+     "32MP selfie",
+     "4K 30fps · front + back"
+    ],
+    "mark": "check"
+   },
+   "note": "Source: oneplus.in Nord CE6 specs, vivo.com/in T5 Pro · ultra wide camera: none",
+   "beats": [
+    {
+     "say": "ముందే చెప్పేస్తాను. ఈ రెండిట్లోనూ, ultra wide camera లేదు.",
+     "mood": "oops",
+     "bubble": "Ultra wide లేదు!"
+    },
+    {
+     "say": "Nord CE6 లో, 50 మెగాపిక్సెల్ main camera, OIS తో. Selfie 32 మెగాపిక్సెల్, autofocus తో. Group selfies కి ఇది plus.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "T5 Pro లో, 50 మెగాపిక్సెల్ Sony IMX882 sensor, OIS తో. Selfie కూడా 32 మెగాపిక్సెల్. రెండిట్లోనూ, ముందు, వెనక 4K video.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "రెండిట్లో రెండో camera, 2 మెగాపిక్సెల్ మాత్రమే. Ultra wide photos మీకు ముఖ్యం అయితే, ఈ రెండూ మీ కోసం కాదు.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "ROUND 4 RESULT",
+   "title": "Camera round: **దాదాపు tie**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_cams.jpg",
+     "fit": "cover",
+     "label": "Nord CE6 · 50MP OIS + 32MP AF"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_camclose.jpg",
+     "fit": "cover",
+     "label": "Nord CE6 · camera"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_cam.jpg",
+     "fit": "contain",
+     "label": "T5 Pro · 50MP Sony IMX882"
+    }
+   ],
+   "items": [
+    "Main: రెండూ 50MP + OIS",
+    "Selfie autofocus: Nord CE6 చిన్న plus"
+   ],
+   "meta": "Images: OnePlus, vivo official websites",
+   "beats": [
+    {
+     "say": "Specs చూస్తే, camera round దాదాపు tie. Main camera రెండిట్లో 50 మెగాపిక్సెల్, OIS తో.",
+     "show": 1,
+     "mood": "talk"
+    },
+    {
+     "say": "Selfie autofocus ఉన్నందుకు, Nord CE6 కి ఒక చిన్న plus point మాత్రమే.",
+     "show": 2,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "05",
+   "title": "Software + **Updates**",
+   "sub": "కొన్నాక Android 17 ఎప్పుడు?",
+   "beats": [
+    {
+     "say": "ఐదో round, software. కొన్న తర్వాత, మీ phone కి ఏం వస్తుందో కూడా ముఖ్యం.",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "SOFTWARE · ANDROID 17",
+   "title": "Android 17: **Nord ముందు**",
+   "left": {
+    "title": "Nord CE6",
+    "items": [
+     "Box లో: OxygenOS 16 (Android 16)",
+     "ColorOS 17 (Android 17): Nov 26 నుంచి (schedule)",
+     "OS updates count: page లో లేదు"
+    ],
+    "mark": "check"
+   },
+   "right": {
+    "title": "vivo T5 Pro",
+    "items": [
+     "Box లో: OriginOS 6 (Android 16)",
+     "OriginOS 7 (Android 17): Jan 2027 చివర",
+     "3 OS + 5 yrs security (launch reports)"
+    ],
+    "mark": "check"
+   },
+   "note": "Source: vivo India newsroom OriginOS 7 timeline · OnePlus ColorOS 17 schedule (9to5Google, Beebom) · FoneArena (T5 Pro policy)",
+   "beats": [
+    {
+     "say": "రెండూ Android 16 తో వచ్చాయి. Nord CE6 లో OxygenOS 16, T5 Pro లో OriginOS 6.",
+     "mood": "talk"
+    },
+    {
+     "say": "OnePlus schedule ప్రకారం, Nord CE6 కి Android 17 based ColorOS 17, నవంబర్ ఇరవై ఆరు నుంచి రావాలి. అంటే, already మొదలైంది.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "vivo official India timeline ప్రకారం, T5 Pro కి OriginOS 7, జనవరి 2027 చివర్లో. Launch reports ప్రకారం, మూడు OS updates, ఐదు సంవత్సరాల security updates.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "OnePlus, ఈ phone కి ఎన్ని OS updates అనేది, official page లో చెప్పలేదు. అందుకే, ఈ round, ఇంకా clear గా చెప్పలేం.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "06",
+   "title": "ఏది **కొనాలి?**",
+   "sub": "Score card + నా pick",
+   "beats": [
+    {
+     "say": "సరే, ఇప్పుడు అసలు ప్రశ్న. ఈ రెండిట్లో, ఏది కొనాలి?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "SCORE CARD",
+   "title": "Round by **round**",
+   "items": [
+    "Battery + charging: **vivo T5 Pro**",
+    "Price (8+128): **Nord CE6** · ₹4,000 తక్కువ",
+    "Water + dust (IP69K): **Nord CE6**",
+    "Brightness + 12GB option: **vivo T5 Pro**",
+    "Camera: tie · Android 17: Nord CE6 ముందు"
+   ],
+   "beats": [
+    {
+     "say": "ఒక్కసారి score card చూద్దాం. Battery, charging లో, vivo T5 Pro.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "ధరలో, Nord CE6. Same variant కి, నాలుగు వేలు తక్కువ.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "Water, dust protection లో కూడా, Nord CE6. IP69K ఉంది.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "Brightness, 12GB RAM option లో, vivo T5 Pro.",
+     "show": 4,
+     "mood": "point"
+    },
+    {
+     "say": "Camera దాదాపు tie. Android 17 update మాత్రం, Nord CE6 కి ముందు వస్తోంది.",
+     "show": 5,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "flip",
+   "kicker": "BEFORE YOU BUY",
+   "title": "ఈ **3 తప్పులు** చేయకండి",
+   "items": [
+    {
+     "bad": "పాత video లో ₹29,999 చూసి వెళ్ళటం",
+     "good": "ఈ రోజు ధర: ₹37,999 నుంచి"
+    },
+    {
+     "bad": "6GB T5 Pro ₹36,999 కే తీసుకోవటం",
+     "good": "₹1,000 ఎక్కువ: 8GB Nord CE6"
+    },
+    {
+     "bad": "Ultra wide కోసం వీటిని కొనటం",
+     "good": "రెండిట్లోనూ ultra wide లేదు"
+    }
+   ],
+   "beats": [
+    {
+     "say": "కొనే ముందు, ఈ మూడు తప్పులు చేయకండి. ఒకటి, పాత video లో ముప్పై వేలు అని చూసి, shop కి వెళ్ళటం. ఈ రోజు ధర, ముప్పై ఎనిమిది వేల దగ్గర మొదలవుతుంది.",
+     "show": 1,
+     "mood": "oops"
+    },
+    {
+     "say": "రెండు, 6GB T5 Pro ని, ₹36,999 కి తీసుకోవటం. ఇంకో వెయ్యి పెడితే, 8GB RAM ఉన్న Nord CE6 వస్తుంది.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "మూడు, ultra wide camera కోసం, ఈ phones కొనటం. ముందే చెప్పినట్టు, రెండిట్లోనూ అది లేదు.",
+     "show": 3,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "BUY · WAIT · SKIP",
+   "title": "ఎవరికి **ఏది**?",
+   "items": [
+    "Battery నే king → **vivo T5 Pro: BUY**",
+    "Gaming + rain/dust protection → **Nord CE6: BUY**",
+    "12GB RAM కావాలి → T5 Pro 12+256",
+    "Ultra wide camera కావాలి → **ఇద్దరూ SKIP**",
+    "Strict ₹30k budget → ₹20k guide చూడండి"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు verdict, మీరు ఎవరు అనే దాన్ని బట్టి. రెండు రోజుల battery, అదే మీకు king అయితే, vivo T5 Pro.",
+     "show": 1,
+     "mood": "talk"
+    },
+    {
+     "say": "Gaming చేస్తారు, వర్షంలో, బయట ఎక్కువ తిరుగుతారు అంటే, Nord CE6.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "12GB RAM కావాలంటే, T5 Pro 12GB, 256GB variant చూడండి.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "Ultra wide camera కావాలంటే, ఈ రెండూ skip చేయండి.",
+     "show": 4,
+     "mood": "oops"
+    },
+    {
+     "say": "మీ budget ఖచ్చితంగా ముప్పై వేలు అయితే, ఇవి ఇప్పుడు ఆ budget లో లేవు. మా ఇరవై వేల లోపు phones guide చూడండి.",
+     "show": 5,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "MY VERDICT · DECEMBER 2026",
+   "title": "నేను అయితే: **Nord CE6**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_kv.jpg",
+     "fit": "cover",
+     "label": "OnePlus Nord CE6"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/op_blue.png",
+     "fit": "contain",
+     "label": "Nord CE6 · Fresh Blue"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-18-compare/p/vv_kv.jpg",
+     "fit": "cover",
+     "label": "vivo T5 Pro"
+    }
+   ],
+   "items": [
+    "Nord CE6 8+128: ₹37,999 (oneplus.in)",
+    "vivo కంటే ₹4,000 తక్కువ",
+    "Battery max కావాలంటే: T5 Pro"
+   ],
+   "beats": [
+    {
+     "say": "ఇక నా verdict. నేను అయితే, OnePlus Nord CE6 నే కొంటాను.",
+     "show": 1,
+     "mood": "happy",
+     "gesture": "thumbs"
+    },
+    {
+     "say": "కారణం simple. Same 8GB, 128GB కి, నాలుగు వేలు తక్కువ. 8,000 mAh battery కూడా, మామూలు వాడకానికి చాలా ఎక్కువే.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "IP69K protection, touch chip, Android 17 update ముందే. ఈ ధరకి, నాకు ఇదే better deal అనిపిస్తోంది.",
+     "show": 2,
+     "mood": "happy"
+    },
+    {
+     "say": "కానీ battery నే మీకు అన్నిటికంటే ముఖ్యం అయితే, vivo T5 Pro కూడా తప్పు choice కాదు. Konala? Vadda? Nord CE6, Konala!",
+     "show": 3,
+     "mood": "wow",
+     "say_te": "కానీ బ్యాటరీ నే మీకు అన్నిటికంటే ముఖ్యం అయితే, వివో టీ ఫైవ్ ప్రో కూడా తప్పు చాయిస్ కాదు. కొనాలా? వద్దా? నార్డ్ సీ ఈ సిక్స్, కొనాలా!",
+     "caption": "Konala? Vadda? **Nord CE6: Konala!**"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "మీ budget ఎంత? **Comment చేయండి**",
+   "sub": "youtube.com/@KonalaVadda",
+   "beats": [
+    {
+     "say": "అయితే, మీరు ఏది తీసుకుంటారు? Nord CE6 ఆ, T5 Pro ఆ? మీ budget ఎంత? Comment లో చెప్పండి.",
+     "mood": "happy"
+    },
+    {
+     "say": "మీ దగ్గర vivo phone ఉంటే, OriginOS 7 update list video నిన్ననే పెట్టాను. అది కూడా చూడండి.",
+     "mood": "point"
+    },
+    {
+     "say": "ఇలాంటి honest comparisons కోసం, Konala Vadda ని subscribe చేయండి. మళ్ళీ కలుద్దాం!",
+     "mood": "happy",
+     "gesture": "thumbs"
+    }
+   ]
+  }
+ ]
+}
