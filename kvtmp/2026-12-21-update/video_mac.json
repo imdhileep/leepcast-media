@@ -1,0 +1,955 @@
+{
+ "out": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/oneplus-coloros-17-update-list.mp4",
+ "format": "landscape",
+ "theme": "konala",
+ "cohost": false,
+ "brand": "KONALA VADDA?",
+ "segment": "UPDATE LIST",
+ "site": "youtube.com/@KonalaVadda",
+ "lid": {
+  "text": "?",
+  "color": "#FFC83D"
+ },
+ "lang": "te",
+ "captions": true,
+ "music": true,
+ "voice_files": "/Users/dk/indic-tts/kv_runs/2026-12-21-update",
+ "thumb": {
+  "text": "ONEPLUS COLOROS 17",
+  "text2": "మీ phone ఉందా?",
+  "tag": "UPDATE LIST",
+  "mood": "wow",
+  "pose": "point",
+  "image": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/nord5_phone.png"
+ },
+ "scenes": [
+  {
+   "kind": "hero",
+   "kicker": "CONFIRMED · ONEPLUS INDIA · DEC 6",
+   "title": "ColorOS 17: మీ **OnePlus** కి ఎప్పుడు?",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_kv2.jpg",
+     "fit": "cover",
+     "label": "ColorOS 17"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/op15_press.jpg",
+     "fit": "cover",
+     "label": "OnePlus 15"
+    }
+   ],
+   "items": [
+    "24 devices · full list",
+    "Dec 24: OnePlus 11",
+    "Dec 29: Pad Go 2"
+   ],
+   "beats": [
+    {
+     "say": "మీ OnePlus phone కి, Android 17 update ఎప్పుడు వస్తుంది? OnePlus official list, ఇదిగో వచ్చేసింది.",
+     "show": 0,
+     "mood": "wow"
+    },
+    {
+     "say": "మొత్తం ఇరవై నాలుగు phones, tablets. ఈ వారమే, డిసెంబర్ ఇరవై నాలుగున, OnePlus 11 కి వస్తోంది.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "మీ phone ఈ list లో ఉందా? లేకపోతే ఏం చేయాలి? date తో సహా చెప్తాను, చివరి వరకు చూడండి.",
+     "show": 3,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "CONFIRMED · ONEPLUS COMMUNITY",
+   "title": "**OxygenOS** కాదు, ఇప్పుడు **ColorOS**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_phone1.jpg",
+     "fit": "contain",
+     "label": "ColorOS 17 lock screen"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_kv2.jpg",
+     "fit": "cover",
+     "label": "ColorOS 17"
+    }
+   ],
+   "items": [
+    [
+     "OOS 16",
+     "చివరి OxygenOS"
+    ],
+    [
+     "ColorOS 17",
+     "Android 17 తో"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "ముందు ఒక పెద్ద change. ఈసారి update పేరు OxygenOS కాదు. ColorOS 17.",
+     "show": 0,
+     "mood": "oops"
+    },
+    {
+     "say": "OnePlus official community posts లో, ప్రతి phone కీ, ColorOS 17 అనే పేరుతోనే, stable update వస్తోంది.",
+     "show": 2
+    },
+    {
+     "say": "అంటే మీ phone లో, OPPO phones లాంటి software వస్తుంది. Look కొంచెం మారుతుంది, settings పేర్లు కొన్ని మారతాయి.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "నచ్చకపోతే, OxygenOS 16 కి వెనక్కి వెళ్ళే option కూడా OnePlus ఇచ్చింది. అది చివర్లో చెప్తాను.",
+     "show": 2,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "01",
+   "title": "ఇప్పటికే **వచ్చిన** phones",
+   "sub": "October · November 2026",
+   "beats": [
+    {
+     "say": "సరే, list లోకి వెళ్దాం. ముందు, ఇప్పటికే update వచ్చేసిన phones.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "01 · OCTOBER 2026 · OFFICIAL SCHEDULE",
+   "title": "October లోనే: **OnePlus 15**, 13, 13s",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_kv1.jpg",
+     "fit": "cover",
+     "label": "ColorOS 17"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/op15_press.jpg",
+     "fit": "cover",
+     "label": "OnePlus 15"
+    }
+   ],
+   "items": [
+    "Oct 29: OnePlus 15, Pad 4",
+    "Oct 30: 15R, 13, 13s"
+   ],
+   "beats": [
+    {
+     "say": "OnePlus అక్టోబర్ పదమూడున, మొదటి official schedule పోస్ట్ చేసింది.",
+     "show": 0
+    },
+    {
+     "say": "అక్టోబర్ ఇరవై తొమ్మిదిన, OnePlus 15, OnePlus Pad 4 కి మొదలైంది.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "మరుసటి రోజు, అక్టోబర్ ముప్పై న, OnePlus 15R, OnePlus 13, OnePlus 13s.",
+     "show": 2
+    },
+    {
+     "say": "ఈ ఐదు devices లో మీది ఉంటే, ఇప్పటికి update వచ్చేసి ఉండాలి. రాకపోతే, Software update page ఒకసారి check చేయండి.",
+     "show": 2,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "01 · NOVEMBER 2026 · ONEPLUS COMMUNITY",
+   "title": "November లో **ఆరు** devices",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/oneplus-12.jpg",
+     "fit": "cover",
+     "label": "OnePlus 12"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/oneplus-open.jpg",
+     "fit": "cover",
+     "label": "OnePlus Open"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/oneplus-nord-6.jpg",
+     "fit": "cover",
+     "label": "OnePlus Nord 6"
+    }
+   ],
+   "items": [
+    "Nov 5: **OnePlus 13R**",
+    "Nov 17: **OnePlus 12**",
+    "Nov 18: **OnePlus Pad 3**",
+    "Nov 24: **OnePlus Open**",
+    "Nov 26: **Nord 6**, **Nord CE6**"
+   ],
+   "beats": [
+    {
+     "say": "తర్వాత November plan. నవంబర్ ఐదున, OnePlus 13R.",
+     "show": 1
+    },
+    {
+     "say": "నవంబర్ పదిహేడున, OnePlus 12. పద్దెనిమిదిన, OnePlus Pad 3.",
+     "show": 3
+    },
+    {
+     "say": "నవంబర్ ఇరవై నాలుగున, fold phone, OnePlus Open.",
+     "show": 4,
+     "mood": "point"
+    },
+    {
+     "say": "ఇరవై ఆరున, Nord 6, Nord CE6. ఇవి కొత్త phones కాబట్టి, మొదటి నుంచే list లో ఉన్నాయి.",
+     "show": 5
+    },
+    {
+     "say": "ఒక interesting విషయం. Nord CE6 stable post, నవంబర్ పద్దెనిమిదినే వచ్చింది. అంటే date కంటే వారం ముందే.",
+     "show": 5,
+     "mood": "wow",
+     "bubble": "వారం ముందే!"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "02",
+   "title": "**December** list: date తో",
+   "sub": "OnePlus India · Dec 6 post",
+   "beats": [
+    {
+     "say": "ఇప్పుడు అసలు ముఖ్యమైన part. December list. ఇక్కడే చాలా మంది wait చేస్తున్నారు.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "02 · CONFIRMED · ONEPLUS INDIA ON X · DEC 6",
+   "title": "December: **ఐదు** dates",
+   "image": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/sched_dec.jpg",
+    "fit": "contain"
+   },
+   "items": [
+    [
+     "5",
+     "dates · Dec 8 to Dec 29"
+    ],
+    [
+     "8",
+     "devices"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "డిసెంబర్ ఆరున, OnePlus India official account, December roll out schedule పోస్ట్ చేసింది.",
+     "show": 0
+    },
+    {
+     "say": "ఐదు dates ఉన్నాయి. డిసెంబర్ ఎనిమిది నుంచి, డిసెంబర్ ఇరవై తొమ్మిది వరకు. మొత్తం ఎనిమిది devices.",
+     "show": 3,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "02 · DEC 8 · OFFICIAL",
+   "title": "Dec 8: **Nord CE6 Lite**, **Pad 2**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_pad.jpg",
+     "fit": "contain",
+     "label": "ColorOS 17 on a tablet"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/ce6lite_phone.png",
+     "fit": "contain",
+     "label": "Nord CE6 Lite"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/ce6lite_kv.jpg",
+     "fit": "cover",
+     "label": "OnePlus Nord CE6 Lite"
+    }
+   ],
+   "items": [
+    "Nord CE6 Lite",
+    "OnePlus Pad 2 · post Dec 4"
+   ],
+   "beats": [
+    {
+     "say": "మొదటి date, డిసెంబర్ ఎనిమిది. OnePlus Nord CE6 Lite, OnePlus Pad 2.",
+     "show": 1
+    },
+    {
+     "say": "Pad 2 కి అయితే, OnePlus community లో stable post డిసెంబర్ నాలుగునే వచ్చింది. India, Europe, global, మూడు regions లో.",
+     "show": 2,
+     "mood": "wow"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "02 · DEC 15 · STABLE POST DEC 7",
+   "title": "Dec 15: **OnePlus 12R**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_phone2.jpg",
+     "fit": "contain",
+     "label": "ColorOS 17"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/op12r.jpg",
+     "fit": "cover",
+     "label": "OnePlus 12R"
+    }
+   ],
+   "items": [
+    "12R + Genshin Impact Edition",
+    "Build CPH2585_17.0.1.200",
+    "వారం ముందే వచ్చింది"
+   ],
+   "beats": [
+    {
+     "say": "డిసెంబర్ పదిహేను. OnePlus 12R, దాంతో పాటు 12R Genshin Impact Edition.",
+     "show": 1
+    },
+    {
+     "say": "ఇక్కడ కూడా OnePlus ముందే ఇచ్చింది. డిసెంబర్ ఏడున, India లో batches గా rollout మొదలైంది అని post చేశారు.",
+     "show": 3,
+     "mood": "wow"
+    },
+    {
+     "say": "12R users, మీకు ఇంకా రాకపోతే, panic అవ్వకండి. batches గా వస్తుంది, కొందరికి కొన్ని రోజులు late అవుతుంది.",
+     "show": 3,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "02 · DEC 17 · STABLE POSTS DEC 9",
+   "title": "Dec 17: **Nord 5**, **Nord CE5**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_phone1.jpg",
+     "fit": "contain",
+     "label": "ColorOS 17 lock screen"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/nord5_phone.png",
+     "fit": "contain",
+     "label": "OnePlus Nord 5"
+    }
+   ],
+   "items": [
+    "Nord 5 · IN + EU",
+    "Nord CE5 · IN",
+    "Build 17.0.1.200"
+   ],
+   "beats": [
+    {
+     "say": "డిసెంబర్ పదిహేడు. Nord 5, Nord CE5. ఇవి India లో బాగా అమ్ముడైన phones.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "ఈ రెండిటికీ, డిసెంబర్ తొమ్మిదినే, stable posts వచ్చాయి. Nord 5 కి India తో పాటు, Europe లో కూడా.",
+     "show": 3
+    },
+    {
+     "say": "అంటే OnePlus ఈసారి, almost ప్రతి phone కీ, date కంటే ముందే ఇస్తోంది. ఇది నిజంగా మంచి విషయం.",
+     "show": 3,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "02 · STILL COMING · OFFICIAL DATES",
+   "title": "ఇంకా **రావాల్సినవి**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/op11.jpg",
+     "fit": "cover",
+     "label": "OnePlus 11"
+    }
+   ],
+   "items": [
+    [
+     "Dec 24",
+     "OnePlus 11"
+    ],
+    [
+     "Dec 29",
+     "OnePlus Pad Go 2"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు ఇంకా రావాల్సినవి. డిసెంబర్ ఇరవై నాలుగున, OnePlus 11. అంటే Christmas eve రోజు.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "OnePlus 11 users, మీ phone పాతది అయినా, Android 17 వస్తోంది. ఇది చాలా మంచి news.",
+     "show": 1,
+     "mood": "happy"
+    },
+    {
+     "say": "చివరగా డిసెంబర్ ఇరవై తొమ్మిదిన, OnePlus Pad Go 2. ఈ నెలలో ఇదే last device.",
+     "show": 2
+    },
+    {
+     "say": "ఒక్కటి గుర్తుపెట్టుకోండి. ఈ date అంటే, rollout మొదలయ్యే రోజు. అందరికీ అదే రోజు రాదు.",
+     "show": 2,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "cards",
+   "kicker": "RECAP · 2026 LIST · OFFICIAL",
+   "title": "మీ phone ఏ **నెల**లో?",
+   "cards": [
+    {
+     "title": "October",
+     "temp": 0.4,
+     "tlabel": "వచ్చేసింది",
+     "items": [
+      "15, 15R",
+      "13, 13s",
+      "Pad 4"
+     ]
+    },
+    {
+     "title": "November",
+     "temp": 1.0,
+     "tlabel": "వచ్చేసింది",
+     "items": [
+      "13R, 12, Open",
+      "Nord 6, CE6",
+      "Pad 3"
+     ]
+    },
+    {
+     "title": "December",
+     "temp": 1.6,
+     "tlabel": "ఇప్పుడు",
+     "items": [
+      "12R, 11",
+      "Nord 5, CE5, CE6 Lite",
+      "Pad 2, Pad Go 2"
+     ]
+    }
+   ],
+   "note": "2026 లో మొత్తం **19** devices",
+   "beats": [
+    {
+     "say": "ఒక్కసారి recap చేద్దాం. October లో, OnePlus 15, 15R, 13, 13s, Pad 4.",
+     "show": 1
+    },
+    {
+     "say": "November లో, 13R, OnePlus 12, Open, Nord 6, Nord CE6, Pad 3.",
+     "show": 2
+    },
+    {
+     "say": "December లో, 12R, OnePlus 11, Nord 5, Nord CE5, Nord CE6 Lite, Pad 2, Pad Go 2.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "అంటే ఈ సంవత్సరంలోనే, పందొమ్మిది devices కి schedule ఉంది. ఇది screenshot తీసి పెట్టుకోండి.",
+     "show": 4,
+     "mood": "happy",
+     "bubble": "Screenshot తీయండి!"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "03",
+   "title": "2027 లో, ఇంకా **list లో లేనివి**",
+   "sub": "Q1 2027 · not on the schedule",
+   "beats": [
+    {
+     "say": "మీ phone ఇప్పటివరకు చెప్పిన వాటిలో లేదా? అయితే ఈ part మీ కోసమే.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "03 · Q1 2027 · OFFICIAL SCHEDULE",
+   "title": "**January-March 2027** లో",
+   "image": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/sched_oct.jpg",
+    "fit": "contain"
+   },
+   "items": [
+    "**OnePlus Nord 4**",
+    "**OnePlus N6**, N6x, N6 Lite",
+    "**OnePlus Pad Lite**",
+    "Exact dates: **ఇంకా చెప్పలేదు**"
+   ],
+   "beats": [
+    {
+     "say": "ట్వెంటీ ట్వెంటీ సెవెన్ మొదటి quarter, అంటే January నుంచి March మధ్య. OnePlus Nord 4.",
+     "show": 1
+    },
+    {
+     "say": "OnePlus N6, N6x, N6 Lite. OnePlus Pad Lite కూడా.",
+     "show": 3
+    },
+    {
+     "say": "వీటికి exact dates, OnePlus ఇంకా చెప్పలేదు. January లో కొత్త monthly list వచ్చే అవకాశం ఉంది. రాగానే చెప్తాను.",
+     "show": 4,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "03 · NOT ON THE OFFICIAL SCHEDULE",
+   "title": "ఈ phones **list లో లేవు**",
+   "items": [
+    "**Nord CE4**, Nord CE4 Lite",
+    "**OnePlus 11R**, Nord 3",
+    "**OnePlus 10** series, first Pad Go",
+    "కొత్త date: **ఇంకా చెప్పలేదు**"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు bad news. Nord CE4, Nord CE4 Lite, ఈ రెండూ, official schedule లో ఎక్కడా లేవు.",
+     "show": 1,
+     "mood": "oops"
+    },
+    {
+     "say": "OnePlus 11R, Nord 3, ఇవి కూడా list లో లేవు.",
+     "show": 2,
+     "mood": "oops"
+    },
+    {
+     "say": "OnePlus 10 series, మొదటి Pad Go, వీటి పేర్లు కూడా లేవు.",
+     "show": 3
+    },
+    {
+     "say": "ఈ phones కి కూడా, security patches వస్తుంటే, phone safe గానే ఉంటుంది. Version మాత్రమే పాతది.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "OnePlus వీటికి వేరే date ఏమీ చెప్పలేదు. కాబట్టి, ColorOS 17 కోసం ఎదురు చూడకండి అనే నా సలహా.",
+     "show": 4,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "kicker": "MY TAKE · KONALA VADDA?",
+   "title": "List లో లేకపోతే **ఏం చేయాలి?**",
+   "left": {
+    "title": "చేయకండి",
+    "items": [
+     "Telegram లో వచ్చిన **ROM files**",
+     "Unknown **update APKs**",
+     "కేవలం update కోసం కొత్త phone"
+    ],
+    "mark": "cross"
+   },
+   "right": {
+    "title": "చేయండి",
+    "items": [
+     "Security updates **install** చేయండి",
+     "Phone బాగుంటే **వాడండి**",
+     "Battery weak అయితేనే **upgrade**"
+    ],
+    "mark": "check"
+   },
+   "beats": [
+    {
+     "say": "నా సలహా simple. Telegram లో, Android 17 ROM అని వచ్చే files, అస్సలు install చేయకండి. Data risk, warranty risk.",
+     "show": 1,
+     "mood": "oops"
+    },
+    {
+     "say": "మీ phone బాగా పని చేస్తుంటే, ఒక్క update కోసం కొత్త phone కొనాల్సిన అవసరం లేదు.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "Battery weak అయిపోయి, apps slow అయితేనే, upgrade గురించి ఆలోచించండి. ఇదే నా honest verdict.",
+     "show": 3,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "04",
+   "title": "ColorOS 17 లో **ఏం కొత్తగా**?",
+   "sub": "Official changelog · OnePlus 12R",
+   "beats": [
+    {
+     "say": "సరే, ఇప్పుడు update వస్తే, మీ phone లో ఏం మారుతుంది? Official changelog నుంచి, ముఖ్యమైనవి మాత్రమే.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "04 · OFFICIAL CHANGELOG · DESIGN",
+   "title": "కొత్త **fluid design**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_phone1.jpg",
+     "fit": "contain",
+     "label": "Fluid clock"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_phone2.jpg",
+     "fit": "contain",
+     "label": "Lock screen styles"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_fold.jpg",
+     "fit": "contain",
+     "label": "ColorOS 17"
+    }
+   ],
+   "items": [
+    "**Luminous Rendering Engine**",
+    "Fluid clock: AOD → Lock → Home",
+    "కొత్త **Quick Settings**, notification drawer",
+    "Floating-island navigation"
+   ],
+   "beats": [
+    {
+     "say": "మొదట design. మొత్తం కొత్త fluid design. Light effects తో, tap చేస్తే elements సాగి, తిరిగి వస్తాయి.",
+     "show": 1,
+     "mood": "wow"
+    },
+    {
+     "say": "Clock, Always On Display నుంచి, Lock screen కి, అక్కడి నుంచి Home screen కి, ఒకే animation లో వెళ్తుంది.",
+     "show": 2
+    },
+    {
+     "say": "Quick Settings, notification drawer, రెండూ redesign అయ్యాయి. Cards ఇప్పుడు light గా, translucent గా ఉంటాయి.",
+     "show": 3
+    },
+    {
+     "say": "System apps లో, కొత్త floating island navigation కూడా వచ్చింది.",
+     "show": 4
+    },
+    {
+     "say": "Flux themes లో, lock screen style మార్చుకోవచ్చు. Clock, photo frame, మీకు నచ్చింది పెట్టుకోండి.",
+     "show": 4,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "04 · OFFICIAL CHANGELOG · PERFORMANCE",
+   "title": "**Laminar Flow Engine**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_kv2.jpg",
+     "fit": "cover",
+     "label": "ColorOS 17"
+    }
+   ],
+   "items": [
+    [
+     "తక్కువ lag",
+     "RAM full అయినా"
+    ],
+    [
+     "Background apps",
+     "అనవసరంగా close కావు"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "నాకు ఇది అన్నిటికంటే useful అనిపించింది. Laminar Flow Engine upgrade.",
+     "show": 0,
+     "mood": "point"
+    },
+    {
+     "say": "Memory ఎక్కువ వాడుతున్నప్పుడు, foreground లో lag తగ్గుతుంది అని OnePlus చెప్తోంది.",
+     "show": 1
+    },
+    {
+     "say": "Background apps కూడా, అనవసరంగా close కావు. అంటే, WhatsApp నుంచి camera కి వెళ్లి వస్తే, app మళ్ళీ load అయ్యే చాన్స్ తక్కువ. ఇది మనకి రోజూ ఉపయోగం.",
+     "show": 2,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "04 · OFFICIAL CHANGELOG · ONEPLUS AI",
+   "title": "AI features: **India** కి useful",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_suggest1.png",
+     "fit": "contain",
+     "label": "Live Alerts · flight"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/coloros-17-osee.jpg",
+     "fit": "contain",
+     "label": "OSee"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/coloros-17-ai-mind-pilot.jpg",
+     "fit": "contain",
+     "label": "ColorOS 17 AI"
+    }
+   ],
+   "items": [
+    "Live Alerts: **Uber, Ola** ride status",
+    "AI Suggest: **train, flight** trips",
+    "**OSee**: document scan, Snap & Translate",
+    "**Mind Space**: PDF, Word summaries"
+   ],
+   "beats": [
+    {
+     "say": "AI side లో, మనకి నచ్చే ఒక feature. Live Alerts లో, Uber, Ola ride status కనిపిస్తుంది.",
+     "show": 1,
+     "mood": "wow"
+    },
+    {
+     "say": "AI Suggest లో, train, flight trip notifications కూడా వస్తాయి.",
+     "show": 2
+    },
+    {
+     "say": "కొత్త OSee tool. Photo తీస్తే, document scan చేస్తుంది. Menu, board ఏదైనా, ఒక్క shot లో translate చేస్తుంది.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "Mind Space లో, PDF, Word files save చేసి, summary తీసుకోవచ్చు.",
+     "show": 4
+    },
+    {
+     "say": "కొత్త Translate app కూడా వచ్చింది. Support ఉన్న earbuds లో, triple tap చేస్తే, phone బయటకు తీయకుండానే voice translation మొదలవుతుంది.",
+     "show": 4,
+     "mood": "wow"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "04 · OFFICIAL CHANGELOG · SECURITY",
+   "title": "Scam **calls** నుంచి safety",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/coloros-17-ai-call-guard.jpg",
+     "fit": "contain",
+     "label": "AI Face Swap Detection"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_suggest2.png",
+     "fit": "contain",
+     "label": "Live Alerts"
+    }
+   ],
+   "items": [
+    "**AI Face Swap Detection**: video calls లో",
+    "AI voice ని పట్టే **Scam Call Detection**",
+    "రెండు apps నుంచి **ఒకేసారి audio**",
+    "Brightness మీ అలవాటు నేర్చుకుంటుంది"
+   ],
+   "beats": [
+    {
+     "say": "Security లో, రెండు పెద్ద features. Video call లో, ఎవరైనా AI తో face మార్చి మాట్లాడితే, AI Face Swap Detection alert ఇస్తుంది.",
+     "show": 1,
+     "mood": "wow"
+    },
+    {
+     "say": "Scam Call Detection కూడా, ఇప్పుడు AI తో చేసిన voice ని గుర్తిస్తుంది. Digital arrest scams టైమ్ లో, ఇది చాలా అవసరం.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "ఇంకా, రెండు apps నుంచి ఒకేసారి audio play చేయొచ్చు. Settings లో toggle ఉంటుంది.",
+     "show": 3
+    },
+    {
+     "say": "కానీ ఒక note. కొన్ని features, phone hardware ని బట్టి, అన్ని models కీ రావు అని OnePlus చెప్పింది.",
+     "show": 4,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "05",
+   "title": "ఎలా **update** చేయాలి?",
+   "sub": "Before you tap Download",
+   "beats": [
+    {
+     "say": "ఇప్పుడు, update ఎలా చేయాలి, ముందు ఏం చేయాలి.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "05 · HOW TO UPDATE",
+   "title": "**Settings** నుంచి update",
+   "image": {
+    "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/c17_phone2.jpg",
+    "fit": "contain"
+   },
+   "items": [
+    "Photos, chats **backup**",
+    "Wi-Fi + **50%** పైన battery",
+    "Settings → **System & updates**",
+    "**Software update** → Download"
+   ],
+   "beats": [
+    {
+     "say": "ముందు మీ phone లో ఇప్పుడు ఏ version ఉందో చూడండి. Settings లో, About device ఓపెన్ చేస్తే, version కనిపిస్తుంది.",
+     "show": 0,
+     "mood": "point"
+    },
+    {
+     "say": "తర్వాత backup. Photos, WhatsApp chats, ముఖ్యమైన files, ఒకసారి save చేసుకోండి.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "Wi-Fi లో చేయండి. Battery యాభై percent పైన ఉంచండి. ఇది పెద్ద update.",
+     "show": 2
+    },
+    {
+     "say": "Settings ఓపెన్ చేసి, System and updates లోకి వెళ్ళండి.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "Software update నొక్కి, ColorOS 17 కనిపిస్తే Download చేయండి. Install అయ్యాక, phone restart అవుతుంది.",
+     "show": 4
+    },
+    {
+     "say": "Update కనిపించకపోతే, ఒకటి రెండు రోజులు ఆగండి. OnePlus batches గా ఇస్తోంది, చివరికి అందరికీ వస్తుంది.",
+     "show": 4,
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "flip",
+   "kicker": "05 · OFFICIAL ROLLBACK GUIDE",
+   "title": "నచ్చకపోతే **OxygenOS 16** కి?",
+   "items": [
+    {
+     "bad": "Update తర్వాత crashes, lag",
+     "good": "Official **rollback package** ఉంది"
+    },
+    {
+     "bad": "Rollback = data delete",
+     "good": "**ముందు backup** తప్పనిసరి"
+    },
+    {
+     "bad": "Problem ఉంటే silent గా ఉండటం",
+     "good": "India: ***#800#** తో bug report"
+    }
+   ],
+   "beats": [
+    {
+     "say": "Update తర్వాత, crashes, lag, లేదా ఏదైనా app పని చేయకపోతే, OxygenOS 16 కి వెళ్ళే official rollback package ఉంది.",
+     "show": 1
+    },
+    {
+     "say": "కానీ జాగ్రత్త. Rollback చేస్తే, phone లో మొత్తం data delete అవుతుంది అని OnePlus clear గా చెప్పింది. Backup లేకుండా చేయకండి.",
+     "show": 2,
+     "mood": "oops"
+    },
+    {
+     "say": "India users, problem ఉంటే, dialer లో star hash eight zero zero hash type చేసి, bug report పంపొచ్చు.",
+     "show": 3,
+     "caption": "India users: dial ***#800#** to report bugs",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "KONALA VADDA? VERDICT",
+   "title": "Update **చేయాలా? వద్దా?**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/op12r.jpg",
+     "fit": "cover",
+     "label": "OnePlus 12R"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/nord5_phone.png",
+     "fit": "contain",
+     "label": "Nord 5"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-21-update/imgm/op11.jpg",
+     "fit": "cover",
+     "label": "OnePlus 11"
+    }
+   ],
+   "items": [
+    "**15, 13, 12R, Nord 5 users**: backup తో, ఇప్పుడే **UPDATE**",
+    "**Work phone?** ఒక వారం **WAIT**, తర్వాత",
+    "**OnePlus 11**: Dec 24 వరకు **WAIT**",
+    "**List లో లేని phone**: ROM files **VADDA**"
+   ],
+   "beats": [
+    {
+     "say": "ఇప్పుడు నా verdict. మీ phone కి update వచ్చేసి, మీ దగ్గర backup ఉంటే, install చేసేయండి. Security, smooth animations, రెండూ వస్తాయి.",
+     "show": 1,
+     "mood": "happy"
+    },
+    {
+     "say": "కానీ office కి, business కి వాడే phone అయితే, ఒక వారం ఆగండి. Community thread లో comments చదివి, problems లేవంటే అప్పుడు చేయండి. నేను అయితే అదే చేస్తాను.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "OnePlus 11 users, డిసెంబర్ ఇరవై నాలుగు వరకు ఆగండి. Sideload చేయాల్సిన అవసరం లేదు.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "List లో లేని phones కి, unofficial ROM files, వద్దు. అది నా clear Vadda.",
+     "show": 4,
+     "mood": "oops"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "మీ **OnePlus** model ఏంటి?",
+   "sub": "youtube.com/@KonalaVadda",
+   "beats": [
+    {
+     "say": "అయితే, మీ OnePlus model ఏంటి? మీకు ColorOS 17 వచ్చిందా? కామెంట్ లో చెప్పండి. ఎక్కువ మంది అడిగిన phones, next video లో cover చేస్తాను.",
+     "mood": "happy"
+    },
+    {
+     "say": "realme users కోసం ColorOS 17 list, Xiaomi users కోసం HyperOS 4 list, Update Lists playlist లో ఉన్నాయి. Subscribe చేయండి, మళ్ళీ కలుద్దాం!",
+     "mood": "happy",
+     "gesture": "thumbs"
+    }
+   ]
+  }
+ ]
+}
