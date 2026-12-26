@@ -1,0 +1,837 @@
+{
+ "out": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/kv-guide-2026-12-26.mp4",
+ "format": "landscape",
+ "theme": "konala",
+ "cohost": false,
+ "brand": "KONALA VADDA?",
+ "segment": "BUYING GUIDE",
+ "site": "youtube.com/@KonalaVadda",
+ "lid": {
+  "text": "?",
+  "color": "#FFC83D"
+ },
+ "lang": "te",
+ "tts": "indicf5",
+ "captions": true,
+ "music": true,
+ "voice_files": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide",
+ "thumb": {
+  "text": "BEST POWER BANK",
+  "text2": "₹2,000 లోపు ఏది?",
+  "tag": "BUYING GUIDE",
+  "mood": "wow",
+  "pose": "point",
+  "image": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/bind_1.png"
+ },
+ "scenes": [
+  {
+   "kind": "hero",
+   "kicker": "BUYING GUIDE · INDIA · DEC 2026",
+   "title": "₹2,000 లోపు **Best Power Bank**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/pb400_6.png",
+     "fit": "contain",
+     "label": "boAt EnergyShroom PB400"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/bind_1.png",
+     "fit": "contain",
+     "label": "Portronics Luxcell Bind Mini 20K"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/noise_4.png",
+     "fit": "contain",
+     "label": "Noise 10000 mAh MagSafe"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/halley_1.png",
+     "fit": "contain",
+     "label": "Portronics Halley 20K (bonus)"
+    }
+   ],
+   "items": [
+    "Official store prices · Dec 26",
+    "5 picks + 1 trap",
+    "చివర్లో నా pick"
+   ],
+   "beats": [
+    {
+     "say": "వెయ్యి రూపాయలకి, రెండు లక్షల mAh power bank. ఇలాంటి listing మీరు కూడా చూసే ఉంటారు. కొనే ముందు, ఈ video చూడండి.",
+     "mood": "wow",
+     "gesture": "open"
+    },
+    {
+     "say": "ఈ రోజు, రెండు వేల లోపు, ఐదు మంచి power banks చూద్దాం. అన్నీ, brand official store లో, ఈ రోజు ఉన్న ధరలతో.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "ఒకటి, laptop కూడా charge చేసే bonus pick. చివర్లో, నేను అయితే ఏది కొంటానో, clear గా చెప్తాను.",
+     "show": 3,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "TRAP · FLIPKART LISTINGS · DEC 26, 2026",
+   "title": "₹980 కి **2,00,000 mAh?**",
+   "items": [
+    [
+     "₹980",
+     "2,00,000 mAh అని listing · Flipkart, Dec 26"
+    ],
+    [
+     "449 g",
+     "boAt 20,000 mAh PB400 బరువు · official"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "ముందు ఈ trap. Flipkart లో, power bank అని search చేస్తే, రెండు లక్షల mAh, ₹980 అని, కొన్ని listings కనిపిస్తున్నాయి.",
+     "show": 1,
+     "mood": "oops"
+    },
+    {
+     "say": "ఇప్పుడు ఒక చిన్న లెక్క. boAt ఇరవై వేల mAh power bank బరువు, 449 grams అని, boAt నే చెప్తోంది.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "పది రెట్లు capacity అంటే, ఇంచుమించు పది రెట్లు cells, పది రెట్లు బరువు ఉండాలి. జేబులో పట్టే size లో, వెయ్యి రూపాయలకి, అది నమ్మలేని విషయం.",
+     "mood": "think"
+    },
+    {
+     "say": "కాబట్టి, ఇలాంటి numbers చూస్తే, నా verdict, Vadda. BIS mark, brand warranty, ఈ రెండూ లేకుండా, power bank కొనకండి.",
+     "mood": "oops",
+     "bubble": "Vadda!"
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "kicker": "TODAY'S PRICES · OFFICIAL BRAND STORES · DEC 26, 2026",
+   "title": "ఈ రోజు **ధరలు**",
+   "bars": [
+    [
+     "boAt EnergyShroom PB300 · 10,000 mAh",
+     1199
+    ],
+    [
+     "boAt EnergyShroom PB400 · 20,000 mAh",
+     1499
+    ],
+    [
+     "URBN Razor · 27,000 mAh (Grey)",
+     1499
+    ],
+    [
+     "Portronics Luxcell Bind Mini 20K",
+     1699
+    ],
+    [
+     "Noise 10,000 mAh Wireless MagSafe",
+     1699
+    ],
+    [
+     "Portronics Halley 20K · 65W (bonus)",
+     2099
+    ]
+   ],
+   "fmt": "inr",
+   "note": "Source: boat-lifestyle.com, urbnworld.com, portronics.com, gonoise.com (checked Dec 26, 2026) · bank offers కాకుండా · ధరలు మారుతాయి",
+   "beats": [
+    {
+     "say": "ఇవి ఈ రోజు ధరలు. boAt EnergyShroom PB300, పది వేల mAh, ₹1,199. అదే boAt PB400, ఇరవై వేల mAh, ₹1,499.",
+     "mood": "point"
+    },
+    {
+     "say": "URBN Razor, ఇరవై ఏడు వేల mAh, grey colour, ₹1,499. Portronics Luxcell Bind Mini 20K, ₹1,699.",
+     "mood": "point"
+    },
+    {
+     "say": "Noise పది వేల mAh wireless MagSafe, ₹1,699. Bonus pick, Portronics Halley 20K, ₹2,099. budget కంటే, తొంభై తొమ్మిది రూపాయలు ఎక్కువ.",
+     "mood": "talk"
+    },
+    {
+     "say": "ఇవన్నీ, brand ల official websites లో, ఈ రోజు ఉన్న sale prices. Flipkart లో, కొన్ని రోజులు ఇంకా తక్కువ కూడా ఉండొచ్చు, check చేయండి.",
+     "mood": "talk"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "01",
+   "title": "mAh అంటే **నిజంగా** ఎంత?",
+   "sub": "Box మీద number vs మీకు వచ్చేది",
+   "beats": [
+    {
+     "say": "Picks కి వెళ్ళే ముందు, ఒక్క నిమిషం. Box మీద ఉన్న mAh number, మీకు మొత్తం రాదు. ఎందుకో చూడండి.",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "big",
+   "kicker": "boAt PB400 · OFFICIAL SPEC SHEET",
+   "title": "20,000 mAh → **13,500 mAh**",
+   "items": [
+    [
+     "20,000",
+     "mAh · 3.7V cells · 74Wh (label)"
+    ],
+    [
+     "13,500",
+     "mAh · rated capacity at 5V (boAt)"
+    ]
+   ],
+   "beats": [
+    {
+     "say": "boAt PB400 spec sheet చూడండి. ఇరవై వేల mAh, 3.7 volts దగ్గర. అంటే, 74 watt hours.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "కానీ phone కి వెళ్ళేది, 5 volts లో. ఆ లెక్కలో, rated capacity, పదమూడు వేల ఐదు వందల mAh అని, boAt నే రాసింది.",
+     "show": 2,
+     "mood": "wow"
+    },
+    {
+     "say": "మీ phone battery, ఐదు వేల mAh అనుకోండి. phone లో కూడా కొంచెం loss ఉంటుంది. కాబట్టి real గా, సుమారు రెండు full charges అనుకోండి. ఇది నా అంచనా, company claim కాదు.",
+     "mood": "talk"
+    },
+    {
+     "say": "అందుకే, power bank కొనేటప్పుడు, rated capacity అని ఉన్న line చూడండి. అదే నిజమైన number.",
+     "mood": "happy",
+     "gesture": "thumbs"
+    }
+   ]
+  },
+  {
+   "kind": "steps",
+   "kicker": "BEFORE YOU BUY",
+   "title": "కొనే ముందు **4 checks**",
+   "items": [
+    "Rated capacity (5V) number చూడండి",
+    "Watts: 22.5W phones కి · 65W laptop కి",
+    "Type-C input ఉందా? (Micro USB పాతది)",
+    "BIS mark + brand warranty"
+   ],
+   "beats": [
+    {
+     "say": "కొనే ముందు, ఈ నాలుగు checks. ఒకటి, rated capacity, ఇందాక చెప్పినట్టు.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "రెండు, watts. phones కి, 22.5 watts చాలు. laptop charge చేయాలంటే, 65 watts Type-C PD కావాలి.",
+     "show": 2,
+     "mood": "point"
+    },
+    {
+     "say": "మూడు, power bank ని charge చేసే port. Type-C input ఉంటే, మీ phone charger తోనే charge అవుతుంది. Micro USB అంటే, పాత cable వెతకాలి.",
+     "show": 3,
+     "mood": "talk"
+    },
+    {
+     "say": "నాలుగు, BIS mark, warranty. Lithium battery కదా, ఇక్కడ cheap గా వెళ్ళకండి.",
+     "show": 4,
+     "mood": "oops"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "02",
+   "title": "Pick 1: **boAt PB300**",
+   "sub": "10,000 mAh · ₹1,199",
+   "beats": [
+    {
+     "say": "సరే, ఇప్పుడు picks. ధర తక్కువ నుంచి, ఎక్కువ కి వెళ్దాం. మొదటిది, boAt EnergyShroom PB300.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "boAt ENERGYSHROOM PB300 · OFFICIAL SPECS",
+   "title": "**255 g** · 16mm · 22.5W",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/pb300_1.png",
+     "fit": "contain",
+     "label": "PB300 · Martian Red"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/pb300_2.jpg",
+     "fit": "cover",
+     "label": "10,000 mAh Li-Polymer"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/pb300_4.jpg",
+     "fit": "cover",
+     "label": "Aluminium casing"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/pb300_3.png",
+     "fit": "contain",
+     "label": "PB300 · Burgundy"
+    }
+   ],
+   "items": [
+    "10,000 mAh · 22.5W fast charging",
+    "2 USB-A + 1 Type-C (2-way)",
+    "255 g · 16mm · aluminium body"
+   ],
+   "meta": "01 / 05 · ₹1,199 · Source: boAt official store, Dec 26",
+   "beats": [
+    {
+     "say": "PB300 లో, పది వేల mAh battery, 22.5 watts fast charging. ధర, ₹1,199.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "రెండు USB A ports, ఒక Type-C port. ఆ Type-C, input, output, రెండిటికీ పనిచేస్తుంది.",
+     "show": 2,
+     "mood": "talk"
+    },
+    {
+     "say": "బరువు, 255 grams. thickness, పదహారు millimetres. aluminium body. జేబులో, bag లో, రోజూ పెట్టుకోవటానికి ఇది సరిపోతుంది.",
+     "show": 3,
+     "mood": "happy"
+    },
+    {
+     "say": "ఎవరికి అంటే, college కి, office కి, రోజూ ఒక్క సారి top up కావాలి, బరువు వద్దు, అలాంటి వాళ్ళకి. Konala.",
+     "mood": "happy",
+     "gesture": "thumbs"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "03",
+   "title": "Pick 2: **boAt PB400**",
+   "sub": "20,000 mAh · ₹1,499",
+   "beats": [
+    {
+     "say": "రెండో pick, అదే boAt నుంచి, పెద్ద అన్న, EnergyShroom PB400.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "boAt ENERGYSHROOM PB400 · OFFICIAL SPECS",
+   "title": "20,000 mAh · **3 devices** ఒకేసారి",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/pb400_1.png",
+     "fit": "contain",
+     "label": "PB400 · Carbon Black"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/pb400_2.jpg",
+     "fit": "cover",
+     "label": "Ports"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/pb400_4.jpg",
+     "fit": "cover",
+     "label": "20,000 mAh"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/pb400_5.jpg",
+     "fit": "cover",
+     "label": "12-layer protection"
+    }
+   ],
+   "items": [
+    "20,000 mAh · 22.5W · QC 3.0 + PD",
+    "2 USB-A + Type-C (2-way) + Micro USB in",
+    "449 g · 28mm"
+   ],
+   "meta": "02 / 05 · ₹1,499 · Source: boAt official store, Dec 26",
+   "beats": [
+    {
+     "say": "PB400 లో, ఇరవై వేల mAh. 22.5 watts, Quick Charge 3.0, Power Delivery support. ధర, ₹1,499.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "రెండు USB A, ఒక Type-C, మొత్తం మూడు devices, ఒకేసారి charge చేయొచ్చు. ఫ్యామిలీ trip కి, ఇది బాగా పనికొస్తుంది.",
+     "show": 2,
+     "mood": "happy"
+    },
+    {
+     "say": "బరువు, 449 grams. PB300 కంటే, దాదాపు రెట్టింపు. ఇది జేబులో కాదు, bag లో పెట్టే power bank.",
+     "show": 3,
+     "mood": "talk"
+    }
+   ]
+  },
+  {
+   "kind": "flip",
+   "kicker": "HONEST CATCH · boAt PB400",
+   "title": "₹1,499 కి **ఒక్క compromise**",
+   "items": [
+    {
+     "bad": "20,000 mAh, fast, చాలు",
+     "good": "Full charge: 6.5 hours (9V 2A, boAt)"
+    },
+    {
+     "bad": "Type-C ఉంది, అంతే",
+     "good": "Micro USB input కూడా · పాత design"
+    }
+   ],
+   "beats": [
+    {
+     "say": "ఇక్కడ ఒక honest catch. ఈ power bank ని, full గా charge చేయటానికి, 9 volt, 2 amp adapter తో, ఆరున్నర గంటలు అని, boAt నే చెప్తోంది.",
+     "show": 1,
+     "mood": "oops"
+    },
+    {
+     "say": "అంటే, రాత్రి charge పెట్టి, పొద్దున్న తీసుకోవాలి. అలాగే Micro USB input కూడా ఉంది, అది పాత design.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "అయినా, ₹1,499 కి, ఇరవై వేల mAh, మూడు ports, boAt warranty. ఎక్కువ మంది కి, ఇది safe choice. Konala.",
+     "mood": "happy",
+     "gesture": "thumbs"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "04",
+   "title": "Pick 3: **URBN Razor**",
+   "sub": "27,000 mAh · ₹1,499",
+   "beats": [
+    {
+     "say": "మూడో pick, capacity కావాలనుకునే వాళ్ళ కోసం. URBN Razor, ఇరవై ఏడు వేల mAh.",
+     "mood": "wow"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "URBN RAZOR · OFFICIAL",
+   "title": "**27,000 mAh** · ₹1,499",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/razor_1.jpg",
+     "fit": "cover",
+     "label": "URBN Razor · Grey"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/razor_2.jpg",
+     "fit": "cover",
+     "label": "Ports + LED"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/razor_3.jpg",
+     "fit": "cover",
+     "label": "Side"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/razor_4.jpg",
+     "fit": "cover",
+     "label": "Blue (store లో వేరే variant)"
+    }
+   ],
+   "items": [
+    "27,000 mAh · 22.5W · QC + PD",
+    "1 USB + 1 Type-C (input/output)",
+    "Grey: ₹1,499 · Green: ₹1,999 (out of stock)"
+   ],
+   "meta": "03 / 05 · Source: urbnworld.com, Dec 26",
+   "beats": [
+    {
+     "say": "Razor లో, ఇరవై ఏడు వేల mAh. 22.5 watts. ఒక USB port, ఒక Type-C port. ఆ Type-C తోనే, power bank కూడా charge అవుతుంది.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "Grey colour, ₹1,499. అంటే, boAt ఇరవై వేల mAh ధరకే, ఏడు వేల mAh ఎక్కువ. Green colour మాత్రం, ₹1,999, ఈ రోజు out of stock.",
+     "show": 3,
+     "mood": "wow"
+    },
+    {
+     "say": "22.5 watts adapter తో, రెండున్నర గంటల్లో charge అవుతుందని, URBN చెప్తోంది. ఇది company claim, నేను test చేయలేదు.",
+     "show": 2,
+     "mood": "talk"
+    }
+   ]
+  },
+  {
+   "kind": "flip",
+   "kicker": "FLIGHT RULE · AKASA AIR + DGCA ADVISORY",
+   "title": "Flight ఎక్కే వాళ్ళు **జాగ్రత్త**",
+   "items": [
+    {
+     "bad": "Check-in bag లో పెడదాం",
+     "good": "Cabin bag లో మాత్రమే"
+    },
+    {
+     "bad": "Flight లో charge చేద్దాం",
+     "good": "Flight లో use / charge కాదు (Jan 2026)"
+    },
+    {
+     "bad": "27,000 mAh, ఏమీ కాదు",
+     "good": "సాధారణంగా 100Wh వరకు (~27,000 mAh)"
+    }
+   ],
+   "beats": [
+    {
+     "say": "Razor కొనే ముందు, flight లో వెళ్ళే వాళ్ళు, ఇది తెలుసుకోండి. Power bank, cabin bag లో మాత్రమే. Check-in bag లో పెట్టకూడదు.",
+     "show": 1,
+     "mood": "oops"
+    },
+    {
+     "say": "January 2026 DGCA advisory తర్వాత, flight లో power bank use చేయటం, charge చేయటం, రెండూ కుదరదు.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "Capacity limit, సాధారణంగా 100 watt hours వరకు, అంటే సుమారు ఇరవై ఏడు వేల mAh అని, Akasa Air చెప్తోంది. Razor, సరిగ్గా ఆ border లో ఉంది. Airport కి వెళ్ళే ముందు, label మీద Wh number, మీ airline rule, రెండూ check చేయండి.",
+     "show": 3,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "05",
+   "title": "Pick 4: **Bind Mini 20K**",
+   "sub": "Cable మర్చిపోయే వాళ్ళకి",
+   "beats": [
+    {
+     "say": "నాలుగో pick. Cable ఇంట్లో మర్చిపోయే వాళ్ళు, ఎవరైనా ఉన్నారా? మీ కోసమే ఇది.",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "PORTRONICS LUXCELL BIND MINI 20K · OFFICIAL",
+   "title": "**Built-in cables** · 20,000 mAh",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/bind_1.png",
+     "fit": "contain",
+     "label": "Luxcell Bind Mini 20K"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/bind_2.jpg",
+     "fit": "cover",
+     "label": "20,000 mAh"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/bind_3.jpg",
+     "fit": "cover",
+     "label": "LED % display"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/bind_4.jpg",
+     "fit": "cover",
+     "label": "BIS certified"
+    }
+   ],
+   "items": [
+    "20,000 mAh · 22.5W",
+    "Built-in Type-C + 8-pin cables + USB-A",
+    "LED % display · BIS certified · 12 months warranty"
+   ],
+   "meta": "04 / 05 · ₹1,699 · Source: portronics.com, Dec 26",
+   "beats": [
+    {
+     "say": "Portronics Luxcell Bind Mini 20K. ఇరవై వేల mAh, 22.5 watts. ధర, ₹1,699.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "Special ఏంటంటే, రెండు cables, body లోనే ఉంటాయి. ఒకటి Type-C, ఇంకొకటి iPhone 8-pin. దానితో పాటు, ఒక USB A port కూడా. మొత్తం మూడు devices.",
+     "show": 2,
+     "mood": "wow"
+    },
+    {
+     "say": "iPhone పదిహేను నుంచి, Type-C వచ్చింది. పాత iPhones కి, 8-pin. అంటే, ఇంట్లో ఎవరి phone అయినా, cable వెతకక్కర్లేదు.",
+     "mood": "happy"
+    },
+    {
+     "say": "LED display లో, percentage కనిపిస్తుంది. BIS certified అని, Portronics official గా రాసింది. పన్నెండు నెలల warranty.",
+     "show": 3,
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "06",
+   "title": "Pick 5: **Noise MagSafe**",
+   "sub": "iPhone users కోసం",
+   "beats": [
+    {
+     "say": "ఐదో pick, iPhone వాడే వాళ్ళ కోసం. Wire లేకుండా, phone వెనక అతుక్కునే power bank.",
+     "mood": "cool"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "NOISE POWER SERIES 10000 mAh WIRELESS MAGSAFE · OFFICIAL",
+   "title": "**15W wireless** · built-in stand",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/noise_2.png",
+     "fit": "contain",
+     "label": "Charcoal Black"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/noise_5.png",
+     "fit": "contain",
+     "label": "Magnetic wireless pad"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/noise_3.png",
+     "fit": "contain",
+     "label": "Green"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/noise_1.png",
+     "fit": "contain",
+     "label": "Moonlight Silver"
+    }
+   ],
+   "items": [
+    "10,000 mAh · 15W wireless",
+    "MagSafe-compatible magnetic snap",
+    "Built-in stand · 4 colours"
+   ],
+   "meta": "05 / 05 · ₹1,699 · Source: gonoise.com, Dec 26",
+   "beats": [
+    {
+     "say": "Noise Power Series, పది వేల mAh, wireless MagSafe. ధర, ₹1,699. నాలుగు colours.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "iPhone వెనక magnet తో అతుక్కుంటుంది. 15 watts wireless charging, అని Noise చెప్తోంది. Wire తో కూడా charge చేయొచ్చు.",
+     "show": 2,
+     "mood": "cool"
+    },
+    {
+     "say": "వెనక చిన్న stand ఉంది. Charge అవుతూనే, phone నిలబెట్టి, video చూడొచ్చు.",
+     "show": 3,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "kind": "flip",
+   "kicker": "HONEST CATCH · WIRELESS",
+   "title": "Android users **గమనించండి**",
+   "items": [
+    {
+     "bad": "ఏ phone కైనా అతుక్కుంటుంది",
+     "good": "చాలా Android phones లో magnets ఉండవు"
+    },
+    {
+     "bad": "Wireless, wire కంటే better",
+     "good": "Wire కంటే energy waste ఎక్కువ"
+    }
+   ],
+   "beats": [
+    {
+     "say": "ఇక్కడ కూడా ఒక catch. చాలా Android phones లో, వెనక magnets ఉండవు. అంటే, magnet case లేకుండా, ఇది అతుక్కోదు.",
+     "show": 1,
+     "mood": "oops"
+    },
+    {
+     "say": "Wireless charging లో, wire తో పోలిస్తే, కొంచెం energy waste అవుతుంది. కాబట్టి, పది వేల mAh నుంచి, wire కంటే తక్కువ charge వస్తుంది.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "iPhone పన్నెండు, లేదా ఆ తర్వాత వచ్చిన iPhone ఉంటే, Konala. Android అయితే, magnet case లేకపోతే, వద్దు. పైన చెప్పిన picks చూడండి.",
+     "mood": "talk"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "07",
+   "title": "Bonus: **Laptop power bank**",
+   "sub": "Portronics Halley 20K · ₹2,099",
+   "beats": [
+    {
+     "say": "ఇప్పుడు bonus pick. Budget కంటే, తొంభై తొమ్మిది రూపాయలు ఎక్కువ. కానీ, laptop కూడా charge చేస్తుంది.",
+     "mood": "wow"
+    }
+   ]
+  },
+  {
+   "kind": "story",
+   "kicker": "PORTRONICS HALLEY 20K · OFFICIAL",
+   "title": "**65W** Type-C PD · ₹2,099",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/halley_1.png",
+     "fit": "contain",
+     "label": "Halley 20K"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/halley_2.jpg",
+     "fit": "cover",
+     "label": "65W PD · 2 Type-C"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/img/halley_3.jpg",
+     "fit": "cover",
+     "label": "Laptop charging"
+    }
+   ],
+   "items": [
+    "20,000 mAh · 65W Type-C PD",
+    "2 Type-C ports · రెండిటికీ 15W each (ఒకేసారి)",
+    "MacBook Air 0-50%: 50 min (Portronics claim)"
+   ],
+   "meta": "BONUS · ₹2,099 · Source: portronics.com, Dec 26",
+   "beats": [
+    {
+     "say": "Portronics Halley 20K. ఇరవై వేల mAh, 65 watts Type-C PD output. ధర, ₹2,099.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "MacBook Air ని, సున్నా నుంచి యాభై శాతం, యాభై నిమిషాల్లో charge చేస్తుందని, Portronics చెప్తోంది. ఇది company claim.",
+     "show": 3,
+     "mood": "wow"
+    },
+    {
+     "say": "ఒక చిన్న point. రెండు devices ఒకేసారి పెడితే, రెండు ports కి, 15 watts చొప్పున వస్తుంది. Laptop కి full speed కావాలంటే, ఒక్కటే పెట్టండి.",
+     "show": 2,
+     "mood": "think"
+    },
+    {
+     "say": "Type-C తో charge అయ్యే laptop ఉండి, travel చేసే వాళ్ళకి, ఈ వంద రూపాయలు worth. మిగతా వాళ్ళకి, అవసరం లేదు.",
+     "mood": "talk"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "num": "08",
+   "title": "ఏది **కొనాలి?**",
+   "sub": "మీ use ని బట్టి",
+   "beats": [
+    {
+     "say": "సరే, ఇప్పుడు అసలు ప్రశ్న. ఈ ఆరింట్లో, మీకు ఏది?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "kind": "bullets",
+   "kicker": "WHO SHOULD BUY WHAT",
+   "title": "మీకు **ఏది?**",
+   "items": [
+    "రోజూ జేబులో, light → **boAt PB300** (₹1,199)",
+    "Family trip, 3 devices → **boAt PB400** (₹1,499)",
+    "Max capacity, అదే ధర → **URBN Razor** (₹1,499)",
+    "Cable మర్చిపోతారు → **Bind Mini 20K** (₹1,699)",
+    "iPhone, wireless → **Noise MagSafe** (₹1,699)",
+    "Type-C laptop → **Halley 20K** (₹2,099)"
+   ],
+   "beats": [
+    {
+     "say": "రోజూ జేబులో పెట్టుకోవాలి, బరువు వద్దు అంటే, boAt PB300.",
+     "show": 1,
+     "mood": "point"
+    },
+    {
+     "say": "Family trip, ఒకేసారి మూడు devices అంటే, boAt PB400. ఇంకా ఎక్కువ capacity, అదే ధరకి కావాలంటే, URBN Razor.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "ఎప్పుడూ cable మర్చిపోయే వాళ్ళకి, Bind Mini 20K. iPhone వాడుతూ, wire వద్దు అంటే, Noise MagSafe.",
+     "show": 5,
+     "mood": "point"
+    },
+    {
+     "say": "Type-C laptop కూడా charge చేయాలంటే, కొంచెం ఎక్కువ పెట్టి, Halley 20K.",
+     "show": 6,
+     "mood": "talk"
+    }
+   ]
+  },
+  {
+   "kind": "hero",
+   "kicker": "KONALA? VADDA? · MY PICK · DEC 2026",
+   "title": "నేను అయితే: **Bind Mini 20K**",
+   "images": [
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/bind_1.png",
+     "fit": "contain",
+     "label": "Portronics Luxcell Bind Mini 20K · Konala!"
+    },
+    {
+     "src": "/Users/dk/indic-tts/kv_runs/2026-12-26-guide/p/pb400_6.png",
+     "fit": "contain",
+     "label": "Budget tight: boAt PB400"
+    }
+   ],
+   "items": [
+    "20,000 mAh · 2 built-in cables",
+    "₹1,699 (Portronics store, Dec 26)",
+    "Budget tight → boAt PB400 ₹1,499"
+   ],
+   "beats": [
+    {
+     "say": "ఇక నా verdict. నేను అయితే, Portronics Luxcell Bind Mini 20K నే కొంటాను.",
+     "show": 1,
+     "mood": "happy",
+     "gesture": "point"
+    },
+    {
+     "say": "కారణం simple. Power bank ఉంటుంది, cable ఉండదు. ఈ problem, నాకు చాలా సార్లు వచ్చింది. ఇందులో, Type-C, 8-pin, రెండు cables body లోనే ఉంటాయి. ఇంట్లో ఎవరి phone అయినా, charge చేయొచ్చు.",
+     "show": 2,
+     "mood": "talk"
+    },
+    {
+     "say": "రెండు వందలు తక్కువలో కావాలంటే, boAt PB400. ఇక ₹1,000 కి, రెండు లక్షల mAh అనే listings, Vadda.",
+     "show": 3,
+     "mood": "point"
+    },
+    {
+     "say": "Konala? Bind Mini 20K, Konala. ఫేక్ capacity, Vadda.",
+     "mood": "happy",
+     "gesture": "thumbs",
+     "bubble": "Konala!"
+    }
+   ]
+  },
+  {
+   "kind": "outro",
+   "title": "మీ phone model ఏంటి? **Comment చేయండి**",
+   "sub": "youtube.com/@KonalaVadda",
+   "beats": [
+    {
+     "say": "అయితే, మీ దగ్గర ఉన్న phone ఏంటి? దానికి ఏ power bank తీసుకుంటారు? Comment లో చెప్పండి. Next guide లో, మీ comments కి answer ఇస్తాను.",
+     "mood": "happy"
+    },
+    {
+     "say": "₹30,000 లోపు ఏ phone తీసుకోవాలో, realme P4 Power, vivo T5x comparison, channel లో ఉంది. అది కూడా చూడండి.",
+     "mood": "point"
+    },
+    {
+     "say": "ఇలాంటి honest buying guides కోసం, Konala Vadda ని subscribe చేయండి. మళ్ళీ కలుద్దాం!",
+     "mood": "happy",
+     "gesture": "thumbs"
+    }
+   ]
+  }
+ ]
+}
