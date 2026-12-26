@@ -1,0 +1,122 @@
+Spring Boot లో Notes CRUD REST API తెలుగులో: notes ని create, read, update, delete చేసే పూర్తి API, మొదటి నుంచి. POST /notes (201 Created + Location header), GET /notes, GET /notes/{id}, PUT /notes/{id}, DELETE /notes/{id} (204 No Content), 400 / 404 error messages. Note ఒక Java record, NoteStore లో synchronized ArrayList (Tomcat threads కోసం). నిజంగా వచ్చిన bug: DELETE /notes/1 కి 204 వచ్చింది కానీ note 2 delete అయింది, DELETE /notes/3 కి 500 "Index 3 out of bounds for length 2". కారణం: notes.remove(id) లో id ఒక int, కాబట్టి Java remove(int index) ని పిలిచింది. Fix: notes.removeIf(n -› n.id() == id). Bonus: List of Integer లో remove(1) index, remove(Integer.valueOf(10)) value.
+
+English: Build a notes CRUD REST API in Spring Boot 4 (Telugu): POST/GET/PUT/DELETE with the right status codes, plus a real List.remove(int) bug where deleting note 1 deleted note 2.
+
+Chapters
+0:00 Hook: తప్పు note delete అయింది
+0:26 Demo: POST 201 + Location, GET list
+1:12 Class diagram
+1:32 CRUD = POST / GET / PUT / DELETE
+2:10 Request journey: DispatcherServlet + Jackson
+2:50 Spring Boot 4 project setup
+3:30 Note record
+3:56 NoteStore: ArrayList + synchronized
+4:44 update() with set(i, note)
+5:12 NoteController + GET endpoints
+5:47 POST: 201 + Location
+6:25 PUT live + DELETE 204
+7:12 Build + first run: wrong note deleted
+7:56 Bug hunt: clues
+8:57 remove(int) vs remove(Object)
+9:36 List vs Map + List of Integer gotcha
+10:30 Fixed run + error cases
+11:03 Recap + quiz
+11:41 Homework
+
+Playlist: Mini Projects in Telugu
+
+Code (Spring Boot 4.1.2, Java 25, Maven): pom.xml = spring-boot-starter-parent 4.1.2 + one dependency spring-boot-starter-webmvc. Files in src/main/java/com/example/notes (package com.example.notes; add the imports your IDE suggests). src/main/resources/application.properties: spring.web.error.include-message=always
+Run: mvn package, then java -jar target/notes-1.jar
+‹ › = less/greater-than (YouTube blocks them); replace before compiling.
+
+== NotesApp.java ==
+@SpringBootApplication
+public class NotesApp {
+ public static void main(String[] args) {
+  SpringApplication.run(NotesApp.class, args);
+ }
+}
+
+== Note.java ==
+public record Note(int id, String title, String body) {}
+
+== NoteStore.java ==
+@Service
+public class NoteStore {
+ private final List‹Note› notes = new ArrayList‹›();
+ private final AtomicInteger next = new AtomicInteger(1);
+ public synchronized List‹Note› all() {
+  return List.copyOf(notes);
+ }
+ public synchronized Optional‹Note› find(int id) {
+  return notes.stream().filter(n -› n.id() == id).findFirst();
+ }
+ public synchronized Note add(String title, String body) {
+  int id = next.getAndIncrement();
+  Note note = new Note(id, title, body);
+  notes.add(note);
+  return note;
+ }
+ public synchronized Optional‹Note› update(int id, String title, String body) {
+  for (int i = 0; i ‹ notes.size(); i++) {
+   if (notes.get(i).id() == id) {
+    Note note = new Note(id, title, body);
+    notes.set(i, note);
+    return Optional.of(note);
+   }
+  }
+  return Optional.empty();
+ }
+ public synchronized boolean delete(int id) {
+  return notes.removeIf(n -› n.id() == id);
+ }
+}
+
+== NoteController.java ==
+@RestController
+@RequestMapping("/notes")
+public class NoteController {
+ private final NoteStore store;
+ public NoteController(NoteStore store) {
+  this.store = store;
+ }
+ record NoteRequest(String title, String body) {}
+ @GetMapping
+ public List‹Note› all() {
+  return store.all();
+ }
+ @GetMapping("/{id}")
+ public Note one(@PathVariable int id) {
+  return store.find(id).orElseThrow(() -› notFound(id));
+ }
+ @PostMapping
+ public ResponseEntity‹Note› create(@RequestBody NoteRequest req) {
+  checkTitle(req);
+  Note note = store.add(req.title(), req.body());
+  URI where = URI.create("/notes/" + note.id());
+  return ResponseEntity.created(where).body(note);
+ }
+ @PutMapping("/{id}")
+ public Note update(@PathVariable int id, @RequestBody NoteRequest req) {
+  checkTitle(req);
+  return store.update(id, req.title(), req.body()).orElseThrow(() -› notFound(id));
+ }
+ @DeleteMapping("/{id}")
+ public ResponseEntity‹Void› delete(@PathVariable int id) {
+  if (!store.delete(id)) {
+   throw notFound(id);
+  }
+  return ResponseEntity.noContent().build();
+ }
+ static void checkTitle(NoteRequest req) {
+  String t = req.title();
+  if (t == null || t.isBlank()) {
+   throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "title is required");
+  }
+ }
+ static ResponseStatusException notFound(int id) {
+  return new ResponseStatusException(HttpStatus.NOT_FOUND, "no note with id " + id);
+ }
+}
+
+#Telugu #Java #JavaProjects
